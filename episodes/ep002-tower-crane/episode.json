@@ -1,0 +1,32 @@
+{
+  "id": "ep002-tower-crane", "status": "ready",
+  "title": "How Does a Tower Crane Build Itself?",
+  "category": "construction",
+  "voice": "af_heart", "speed": 1.04, "gap": 0.2,
+  "lines": [
+    {"shot": "hook",   "text": "Nothing on this site is tall enough to build this crane."},
+    {"shot": "itself", "text": "So the crane builds itself."},
+    {"shot": "start",  "text": "It starts small. A truck crane stacks the first few pieces, then drives away."},
+    {"shot": "stuck",  "text": "But the building keeps growing, so the crane has to grow too."},
+    {"shot": "sleeve", "text": "The secret is this steel sleeve, wrapped around the top of the mast."},
+    {"shot": "weight", "text": "First, the crane picks up a weight, just to balance itself."},
+    {"shot": "unbolt", "text": "Then the crew does something that sounds crazy. They unbolt the top of the crane."},
+    {"shot": "held",   "text": "The cab, the arm, all of it, is now held up by the sleeve."},
+    {"shot": "push",   "text": "A hydraulic ram pushes, and the whole top rises about twenty feet."},
+    {"shot": "gap",    "text": "That leaves a gap, exactly one mast section tall."},
+    {"shot": "insert", "text": "Here's the clever part. The crane lifts its own next piece, and slides it into its own neck."},
+    {"shot": "bolted", "text": "Bolt it in, and the crane is twenty feet taller."},
+    {"shot": "repeat", "text": "Then it does that again, and again, until it looks down on everything."},
+    {"shot": "down",   "text": "And when the job is done, it runs the whole trick backwards, and shrinks itself down."},
+    {"shot": "outro",  "text": "It has to, because"}
+  ],
+  "emphasis": ["nothing", "itself", "small", "grow", "sleeve", "balance", "unbolt", "crazy", "held", "rises", "twenty", "gap", "own", "neck", "taller", "again", "everything", "backwards", "shrinks"],
+  "description": "Tower cranes are taller than anything around that could build them. The trick is a steel sleeve, a hydraulic ram, and a crane that lifts its own next piece.",
+  "tags": ["tower crane", "how cranes work", "construction", "climbing crane", "engineering explained", "how it works", "3d animation"],
+  "sources": [
+    {"title": "How Tower Cranes Work (HowStuffWorks)", "url": "https://science.howstuffworks.com/transport/engines-equipment/tower-crane4.htm"},
+    {"title": "The Role of Tower Cranes in High-Rise Projects (NY Engineers)", "url": "https://www.ny-engineers.com/blog/the-role-of-tower-cranes-in-high-rise-building-projects"},
+    {"title": "How Do Tower Cranes Work? (ScienceABC)", "url": "https://www.scienceabc.com/innovation/how-do-tower-cranes-work"}
+  ],
+  "facts": ["weight hung on the jib to balance the counterweight", "top unbolted from mast, carried by climbing frame", "rams push it up about 20 ft / 6 m", "crane lifts the next section into the gap", "comes down by reversing the process"]
+}

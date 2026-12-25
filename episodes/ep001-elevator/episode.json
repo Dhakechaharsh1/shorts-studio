@@ -1,0 +1,131 @@
+{
+  "id": "ep001-elevator",
+  "title": "What Happens If an Elevator Cable Snaps?",
+  "category": "everyday machines",
+  "voice": "af_heart",
+  "speed": 1.04,
+  "gap": 0.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "text": "If every cable on your elevator snapped right now,"
+    },
+    {
+      "shot": "plunge",
+      "text": "you probably wouldn't hit the bottom."
+    },
+    {
+      "shot": "ropes",
+      "text": "First, that's a lot of cables. Most elevators hang from four to eight of them,"
+    },
+    {
+      "shot": "single",
+      "text": "and any single one can hold the whole car."
+    },
+    {
+      "shot": "snap",
+      "text": "But say they all go at once."
+    },
+    {
+      "shot": "drop",
+      "text": "The car drops, and that wakes up something you never see."
+    },
+    {
+      "shot": "loop",
+      "text": "A thinner rope, looped from the car to a wheel at the top of the shaft."
+    },
+    {
+      "shot": "spin",
+      "text": "The faster you fall, the faster that wheel spins."
+    },
+    {
+      "shot": "jam",
+      "text": "Just a little too fast, and two weights swing out and jam it."
+    },
+    {
+      "shot": "lever",
+      "text": "The wheel stops. The thin rope stops. But the car is still falling,"
+    },
+    {
+      "shot": "wedgeup",
+      "text": "so the rope yanks a lever, and pulls steel wedges up against the rails."
+    },
+    {
+      "shot": "taper",
+      "text": "Here's the clever part. The wedges sit in a narrowing slot, so the harder the car pushes down, the tighter they bite."
+    },
+    {
+      "shot": "bite",
+      "text": "The fall itself becomes the brake."
+    },
+    {
+      "shot": "stop",
+      "text": "The car grinds to a stop in just a few feet."
+    },
+    {
+      "shot": "buffer",
+      "text": "And if all of that fails, there's a giant shock absorber waiting at the bottom."
+    },
+    {
+      "shot": "outro",
+      "text": "Which means you'd almost certainly be fine, even"
+    }
+  ],
+  "emphasis": [
+    "every",
+    "snapped",
+    "four",
+    "eight",
+    "single",
+    "all",
+    "drops",
+    "thinner",
+    "faster",
+    "weights",
+    "jam",
+    "stops",
+    "lever",
+    "wedges",
+    "tighter",
+    "brake",
+    "stop",
+    "shock",
+    "absorber",
+    "fine"
+  ],
+  "status": "ready",
+  "description": "Every elevator has a brake that needs no power, no computer and no person. It is set off by the fall itself. Here is the hidden rope, wheel and wedge that catch you.",
+  "tags": [
+    "how elevators work",
+    "elevator safety",
+    "elevator cable",
+    "speed governor",
+    "engineering explained",
+    "how it works",
+    "3d animation"
+  ],
+  "sources": [
+    {
+      "title": "How Elevators Work: safety systems and ropes (HowStuffWorks)",
+      "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator4.htm"
+    },
+    {
+      "title": "How Elevators Work: governors and brakes (HowStuffWorks)",
+      "url": "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm"
+    },
+    {
+      "title": "Elevator governor and safeties (US Mine Safety and Health Administration)",
+      "url": "https://arlweb.msha.gov/s&hinfo/paper7.htm"
+    },
+    {
+      "title": "Governor module (TK Elevator)",
+      "url": "https://www.tkelevator.com/us-en/tools/classroom-on-demand/governor-module.html"
+    }
+  ],
+  "facts": [
+    "4 to 8 ropes; one can hold the car (HowStuffWorks)",
+    "governor trips about 15-25% over normal speed (MSHA)",
+    "stopped governor rope pulls wedges up a taper onto the rails (MSHA)",
+    "weights swing out and catch a ratchet (HowStuffWorks)"
+  ]
+}
