@@ -41,12 +41,26 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         n = len(" ".join(x["w"] for x in c)); fs = f"\\fs{int(size * 20 / n)}" if n > 20 else ""
         out.append(f"Dialogue: 0,{ts(s)},{ts(e)},Cap,,0,0,0,,{{\\pos(540,{y}){fs}\\fscx86\\fscy86\\t(0,70,\\fscx104\\fscy104)\\t(70,130,\\fscx100\\fscy100)}}{t}\n")
     open(path, "w").write("".join(out)); return len(chunks)
+def loud(f):
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1]), float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r)[-1])
+def master(o, run):
+    """Set loudness to -14 LUFS and measure the finished AAC file, so the result is the same on every ffmpeg version."""
+    gain, ceil = -14 - loud(f"{o}/mix.wav")[0], -2.0
+    for _ in range(5):
+        run("-i", f"{o}/mix.wav", "-af", f"volume={gain:.2f}dB,alimiter=limit={10 ** (ceil / 20):.4f}:attack=4:release=60:level=false,aresample=48000", "-c:a", "aac", "-b:a", "192k", f"{o}/sound.m4a")
+        I, pk = loud(f"{o}/sound.m4a")
+        if pk <= -.8 and abs(I + 14) <= .6: break
+        if pk > -.8: ceil -= pk + 1.1
+        gain += -14 - I
+    print(f"master ok: {I} LUFS, peak {pk} dB")
 def main(ep_dir):
     ep = json.load(open(f"{ep_dir}/episode.json")); o = f"out/{ep['id']}"; tl = json.load(open(f"{o}/timeline.json")); meta = json.load(open(f"{o}/cues.json"))
     n = captions(ep, tl, f"{o}/captions.ass"); shots = sorted(f for f in glob.glob(f"{o}/shots/*.mp4") if ".tmp." not in f); want = [f"{i:02d}-{s['id']}" for i, s in enumerate(meta["shots"])]; have = [f.split("/")[-1][:-4] for f in shots]
     if have != want: raise SystemExit(f"missing shots: {sorted(set(want) - set(have))}")
     open(f"{o}/list.txt", "w").write("".join(f"file 'shots/{h}.mp4'\n" for h in have)); run = lambda *a: subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *a], check=True)
     run("-f", "concat", "-safe", "0", "-i", f"{o}/list.txt", "-c", "copy", f"{o}/picture.mp4")
-    run("-i", f"{o}/picture.mp4", "-i", f"{o}/mix.wav", "-vf", f"ass={o}/captions.ass:fontsdir=assets/fonts", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9,aresample=48000", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "12M", "-bufsize", "18M", "-profile:v", "high", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", f"{o}/{ep['id']}.mp4")
+    master(o, run)
+    run("-i", f"{o}/picture.mp4", "-i", f"{o}/sound.m4a", "-vf", f"ass={o}/captions.ass:fontsdir=assets/fonts", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "12M", "-bufsize", "18M", "-profile:v", "high", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "copy", "-movflags", "+faststart", "-shortest", f"{o}/{ep['id']}.mp4")
     print(f"edit ok: {n} captions -> {o}/{ep['id']}.mp4")
 if __name__ == "__main__": main(sys.argv[1].rstrip("/"))

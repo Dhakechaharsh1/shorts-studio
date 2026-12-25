@@ -51,7 +51,8 @@ jobs:
           OK=""; for e in $IDS; do ./make.sh "$e" && OK="$OK $e" || echo "::warning::$e did not pass"; done
           [ -n "$OK" ] || exit 1; echo "ok=$OK" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
-        with: {name: videos, path: 'out/*/ep*.mp4', retention-days: 14}
+        if: always()
+        with: {name: videos, if-no-files-found: ignore, path: 'out/*/ep*.mp4', retention-days: 14}
       - name: Publish
         if: env.YT_REFRESH_TOKEN != ''
         env: {OK: '${{ steps.make.outputs.ok }}', PRIV: '${{ inputs.privacy }}'}
@@ -60,4 +61,4 @@ jobs:
         if: always()
         run: |
           git config user.name studio-bot; git config user.email studio-bot@users.noreply.github.com
-          git add data queue; git diff --cached --quiet || { git commit -qm "Studio log $(date +%F)"; git pull -q --rebase; git push -q; }
+          mkdir -p data; git add data queue; git diff --cached --quiet || { git commit -qm "Studio log $(date +%F)"; git pull -q --rebase; git push -q; }
