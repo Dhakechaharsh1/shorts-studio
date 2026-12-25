@@ -44,6 +44,6 @@ jobs:
             if ./make.sh "$e"; then
               gh release view "$e" >/dev/null 2>&1 || gh release create "$e" --title "$e" --notes "Finished Short, made automatically." --latest=false
               gh release upload "$e" "out/$e/$e.mp4" --clobber
-              python tools/outbox.py add "$e"; git add data; git commit -qm "Video ready: $e"; git pull -q --rebase origin main; git push -q origin HEAD:main
+              git pull -q --rebase origin main; python tools/outbox.py add "$e"; git add data; git commit -qm "Video ready: $e"; git pull -q --rebase origin main; git push -q origin HEAD:main
             else echo "::warning::$e did not pass the quality check"; bad=1; fi
           done; exit $bad

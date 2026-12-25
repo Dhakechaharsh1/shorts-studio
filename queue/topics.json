@@ -1,212 +1,242 @@
 [
  {
-  "title": "What Happens If an Elevator Cable Snaps?",
-  "category": "everyday machines",
-  "episode": "ep001-elevator",
-  "base": 9.5,
-  "status": "ready"
- },
- {
-  "title": "How Does a Tower Crane Build Itself?",
-  "category": "construction",
-  "episode": "ep002-tower-crane",
-  "base": 9.4,
-  "status": "ready"
- },
- {
   "title": "How Does a Canal Lift a Whole Ship Uphill?",
   "category": "ships",
   "episode": null,
   "base": 9.2,
-  "status": "idea"
- },
- {
-  "title": "Why Doesn't a Parking Brake Fail on a Hill?",
-  "category": "cars",
-  "episode": null,
-  "base": 7.4,
-  "status": "idea"
- },
- {
-  "title": "How Does a Tunnel Boring Machine Never Get Stuck?",
-  "category": "construction",
-  "episode": null,
-  "base": 8.9,
-  "status": "idea"
+  "status": "idea",
+  "score": 9.2
  },
  {
   "title": "How Do They Build a Bridge in the Middle of the Sea?",
   "category": "construction",
   "episode": null,
   "base": 9.1,
-  "status": "idea"
- },
- {
-  "title": "How Does a Toilet Flush With No Electricity?",
-  "category": "home",
-  "episode": null,
-  "base": 8.6,
-  "status": "idea"
- },
- {
-  "title": "What's Really Inside a Fire Hydrant?",
-  "category": "city",
-  "episode": null,
-  "base": 8.3,
-  "status": "idea"
- },
- {
-  "title": "How Does a Key Know Which Lock It Fits?",
-  "category": "everyday machines",
-  "episode": null,
-  "base": 8.8,
-  "status": "idea"
- },
- {
-  "title": "How Does a Gas Pump Know When Your Tank Is Full?",
-  "category": "cars",
-  "episode": null,
-  "base": 9.0,
-  "status": "idea"
- },
- {
-  "title": "How Does a Submarine Sink on Purpose?",
-  "category": "ships",
-  "episode": null,
-  "base": 8.8,
-  "status": "idea"
- },
- {
-  "title": "Why Do Airplane Wheels Smoke When They Land?",
-  "category": "aircraft",
-  "episode": null,
-  "base": 8.2,
-  "status": "idea"
- },
- {
-  "title": "How Does an Ejection Seat Clear the Tail?",
-  "category": "aircraft",
-  "episode": null,
-  "base": 8.5,
-  "status": "idea"
+  "status": "idea",
+  "score": 9.1
  },
  {
   "title": "How Does a Seat Belt Know You're Crashing?",
   "category": "cars",
   "episode": null,
   "base": 9.1,
-  "status": "idea"
+  "status": "idea",
+  "score": 9.1
  },
  {
-  "title": "How Does an Escalator Hide Its Steps?",
-  "category": "everyday machines",
-  "episode": null,
-  "base": 8.7,
-  "status": "idea"
- },
- {
-  "title": "What Happens Under the Road When You Hit a Speed Camera?",
-  "category": "city",
-  "episode": null,
-  "base": 7.2,
-  "status": "idea"
- },
- {
-  "title": "How Does a Vending Machine Tell Fake Coins?",
-  "category": "everyday machines",
-  "episode": null,
-  "base": 8.4,
-  "status": "idea"
- },
- {
-  "title": "How Do Skyscrapers Survive Earthquakes?",
-  "category": "construction",
-  "episode": null,
-  "base": 8.9,
-  "status": "idea"
- },
- {
-  "title": "How Does a Roller Coaster Stop Without Brake Pads?",
-  "category": "everyday machines",
-  "episode": null,
-  "base": 8.6,
-  "status": "idea"
- },
- {
-  "title": "How Does a Zipper Actually Hold?",
-  "category": "everyday machines",
-  "episode": null,
-  "base": 7.9,
-  "status": "idea"
- },
- {
-  "title": "How Does Water Reach the 50th Floor?",
-  "category": "city",
-  "episode": null,
-  "base": 8.5,
-  "status": "idea"
- },
- {
-  "title": "How Does a Ballpoint Pen Not Leak?",
-  "category": "everyday machines",
-  "episode": null,
-  "base": 7.8,
-  "status": "idea"
- },
- {
-  "title": "How Do Train Tracks Switch Without Derailing the Train?",
-  "category": "trains",
-  "episode": null,
-  "base": 8.8,
-  "status": "idea"
- },
- {
-  "title": "How Does a Car Differential Let Wheels Turn at Different Speeds?",
+  "title": "How Does a Gas Pump Know When Your Tank Is Full?",
   "category": "cars",
   "episode": null,
-  "base": 8.3,
-  "status": "idea"
- },
- {
-  "title": "How Does a Microwave Lock Keep the Waves In?",
-  "category": "home",
-  "episode": null,
-  "base": 7.9,
-  "status": "idea"
- },
- {
-  "title": "How Does a Smoke Detector Smell Fire?",
-  "category": "home",
-  "episode": null,
-  "base": 8.3,
-  "status": "idea"
- },
- {
-  "title": "What Happens Inside a Concrete Truck If It Stops Spinning?",
-  "category": "construction",
-  "episode": null,
-  "base": 8.7,
-  "status": "idea"
- },
- {
-  "title": "How Does an Oil Rig Float Without Drifting Away?",
-  "category": "ships",
-  "episode": null,
-  "base": 8.7,
-  "status": "idea"
- },
- {
-  "title": "How Does a Traffic Light Know You're Waiting?",
-  "category": "city",
-  "episode": null,
-  "base": 8.8,
-  "status": "idea"
+  "base": 9.0,
+  "status": "idea",
+  "score": 9.0
  },
  {
   "title": "How Does a Helicopter Land With a Dead Engine?",
   "category": "aircraft",
   "episode": null,
   "base": 9.0,
-  "status": "idea"
+  "status": "idea",
+  "score": 9.0
+ },
+ {
+  "title": "How Does a Tunnel Boring Machine Never Get Stuck?",
+  "category": "construction",
+  "episode": null,
+  "base": 8.9,
+  "status": "idea",
+  "score": 8.9
+ },
+ {
+  "title": "How Do Skyscrapers Survive Earthquakes?",
+  "category": "construction",
+  "episode": null,
+  "base": 8.9,
+  "status": "idea",
+  "score": 8.9
+ },
+ {
+  "title": "How Does a Key Know Which Lock It Fits?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 8.8,
+  "status": "idea",
+  "score": 8.8
+ },
+ {
+  "title": "How Does a Submarine Sink on Purpose?",
+  "category": "ships",
+  "episode": null,
+  "base": 8.8,
+  "status": "idea",
+  "score": 8.8
+ },
+ {
+  "title": "How Do Train Tracks Switch Without Derailing the Train?",
+  "category": "trains",
+  "episode": null,
+  "base": 8.8,
+  "status": "idea",
+  "score": 8.8
+ },
+ {
+  "title": "How Does a Traffic Light Know You're Waiting?",
+  "category": "city",
+  "episode": null,
+  "base": 8.8,
+  "status": "idea",
+  "score": 8.8
+ },
+ {
+  "title": "How Does an Escalator Hide Its Steps?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 8.7,
+  "status": "idea",
+  "score": 8.7
+ },
+ {
+  "title": "What Happens Inside a Concrete Truck If It Stops Spinning?",
+  "category": "construction",
+  "episode": null,
+  "base": 8.7,
+  "status": "idea",
+  "score": 8.7
+ },
+ {
+  "title": "How Does an Oil Rig Float Without Drifting Away?",
+  "category": "ships",
+  "episode": null,
+  "base": 8.7,
+  "status": "idea",
+  "score": 8.7
+ },
+ {
+  "title": "How Does a Toilet Flush With No Electricity?",
+  "category": "home",
+  "episode": null,
+  "base": 8.6,
+  "status": "idea",
+  "score": 8.6
+ },
+ {
+  "title": "How Does a Roller Coaster Stop Without Brake Pads?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 8.6,
+  "status": "idea",
+  "score": 8.6
+ },
+ {
+  "title": "How Does an Ejection Seat Clear the Tail?",
+  "category": "aircraft",
+  "episode": null,
+  "base": 8.5,
+  "status": "idea",
+  "score": 8.5
+ },
+ {
+  "title": "How Does Water Reach the 50th Floor?",
+  "category": "city",
+  "episode": null,
+  "base": 8.5,
+  "status": "idea",
+  "score": 8.5
+ },
+ {
+  "title": "How Does a Vending Machine Tell Fake Coins?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 8.4,
+  "status": "idea",
+  "score": 8.4
+ },
+ {
+  "title": "What's Really Inside a Fire Hydrant?",
+  "category": "city",
+  "episode": null,
+  "base": 8.3,
+  "status": "idea",
+  "score": 8.3
+ },
+ {
+  "title": "How Does a Car Differential Let Wheels Turn at Different Speeds?",
+  "category": "cars",
+  "episode": null,
+  "base": 8.3,
+  "status": "idea",
+  "score": 8.3
+ },
+ {
+  "title": "How Does a Smoke Detector Smell Fire?",
+  "category": "home",
+  "episode": null,
+  "base": 8.3,
+  "status": "idea",
+  "score": 8.3
+ },
+ {
+  "title": "Why Do Airplane Wheels Smoke When They Land?",
+  "category": "aircraft",
+  "episode": null,
+  "base": 8.2,
+  "status": "idea",
+  "score": 8.2
+ },
+ {
+  "title": "How Does a Zipper Actually Hold?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 7.9,
+  "status": "idea",
+  "score": 7.9
+ },
+ {
+  "title": "How Does a Microwave Lock Keep the Waves In?",
+  "category": "home",
+  "episode": null,
+  "base": 7.9,
+  "status": "idea",
+  "score": 7.9
+ },
+ {
+  "title": "How Does a Ballpoint Pen Not Leak?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 7.8,
+  "status": "idea",
+  "score": 7.8
+ },
+ {
+  "title": "Why Doesn't a Parking Brake Fail on a Hill?",
+  "category": "cars",
+  "episode": null,
+  "base": 7.4,
+  "status": "idea",
+  "score": 7.4
+ },
+ {
+  "title": "What Happens Under the Road When You Hit a Speed Camera?",
+  "category": "city",
+  "episode": null,
+  "base": 7.2,
+  "status": "idea",
+  "score": 7.2
+ },
+ {
+  "title": "What Happens If an Elevator Cable Snaps?",
+  "category": "everyday machines",
+  "episode": "ep001-elevator",
+  "base": 9.5,
+  "status": "done",
+  "score": 9.5
+ },
+ {
+  "title": "How Does a Tower Crane Build Itself?",
+  "category": "construction",
+  "episode": "ep002-tower-crane",
+  "base": 9.4,
+  "status": "done",
+  "score": 9.4
  }
 ]
