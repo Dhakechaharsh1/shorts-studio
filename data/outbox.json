@@ -9,5 +9,16 @@
   "youtube_category_id": "28",
   "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep001-elevator/ep001-elevator.mp4",
   "made_at": "2026-12-25T14:54:58+00:00"
+ },
+ {
+  "id": "ep002-tower-crane",
+  "buffer_post_id": null,
+  "live_at": null,
+  "title": "How Does a Tower Crane Build Itself?",
+  "category": "construction",
+  "text": "Tower cranes are taller than anything around that could build them. The trick is a steel sleeve, a hydraulic ram, and a crane that lifts its own next piece.\n\nSources: How Tower Cranes Work (HowStuffWorks); The Role of Tower Cranes in High-Rise Projects (NY Engineers); How Do Tower Cranes Work? (ScienceABC)\n\n3D animation made with code. Narration is a synthetic voice.\n\n#howitworks #engineering #shorts",
+  "youtube_category_id": "28",
+  "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep002-tower-crane/ep002-tower-crane.mp4",
+  "made_at": "2026-12-25T15:24:38+00:00"
  }
 ]
