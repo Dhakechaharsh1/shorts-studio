@@ -5,27 +5,13 @@ jobs:
   t:
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    strategy:
-      fail-fast: false
-      matrix: {cfg: ['swiftshader 1', 'swiftshader 4', 'mesa 1', 'mesa 2', 'mesa 4']}
-    env: {STUDIO_MODELS: '${{ github.workspace }}/models'}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12', cache: pip}
       - uses: actions/setup-node@v4
         with: {node-version: 22, cache: npm}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libvulkan1 mesa-vulkan-drivers && pip install -q -r requirements.txt && npm ci --silent
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libvulkan1 mesa-vulkan-drivers libgl1-mesa-dri libegl1
       - run: ./setup.sh
-      - name: Test
-        run: |
-          nproc; grep -m1 "model name" /proc/cpuinfo; ls /usr/share/vulkan/icd.d
-          python tools/voice.py episodes/ep001-elevator
-          set -- ${{ matrix.cfg }}
-          for v in "" VK_ICD_FILENAMES=/usr/share/vulkan/icd.d/lvp_icd.json; do
-            [ "$1" = swiftshader ] && [ -n "$v" ] && continue
-            echo "== $1 workers=$2 ${v:-plain}"; s=$(date +%s)
-            env $v DRIVER=$1 timeout 600 node engine/render.mjs episodes/ep001-elevator --fps 6 --only hook,bite,stop,buffer --workers $2 | tail -4; echo "RESULT $1 w$2 ${v:0:3} $(( $(date +%s) - s ))s"
-          done
-          DRIVER=$1 timeout 200 node -e "
-          import('playwright-core').then(async({chromium})=>{const A={swiftshader:['--use-angle=swiftshader','--enable-unsafe-swiftshader'],mesa:['--use-angle=vulkan','--enable-features=Vulkan','--disable-vulkan-surface']};const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--ignore-gpu-blocklist',...A[process.env.DRIVER]]});const p=await b.newPage();console.log('RENDERER',await p.evaluate(()=>{const g=document.createElement('canvas').getContext('webgl2');if(!g)return 'none';const e=g.getExtension('WEBGL_debug_renderer_info');return g.getParameter(e.UNMASKED_RENDERER_WEBGL)}));await b.close()})"
+        env: {STUDIO_MODELS: '${{ github.workspace }}/models'}
+      - run: STUDIO_MODELS=$PWD/models python tools/voice.py episodes/ep001-elevator && node look.mjs
