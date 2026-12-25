@@ -6,7 +6,7 @@ You run the whole creative side alone, wearing four hats in order. Goal: one fin
 `python3 tools/stock.py`. If it says STOP, end the session right there: no research, no episode, no message. Otherwise run `./setup.sh`.
 
 ## 1. Direct (2 minutes)
-Read `data/lessons.md`, `data/trends.json`, the top 5 of `queue/topics.json` and the last lines of `team/NOTES.md`. Take the best-ranked topic that can be shown as a machine cut open. Never the same category twice in a row. Add 1 or 2 new ideas to the queue, inspired by what is working. Never remake somebody else's video: same subject is fine, their script, shots or title are not.
+Read `data/lessons.md`, the top 5 of `queue/topics.json` and the last lines of `team/NOTES.md`. Take the best-ranked topic that can be shown as a machine cut open. Never the same category twice in a row. Add 1 or 2 new ideas to the queue, inspired by what is working. Never remake somebody else's video: same subject is fine, their script, shots or title are not.
 
 ## 2. Research
 2 to 4 web searches. Every number or "always/never" in the script needs a source; if two sources disagree, soften or cut the claim. Put `sources` (2+) and `facts` in episode.json. No medical, political, legal or money topics, no real people, no how-to for anything dangerous.

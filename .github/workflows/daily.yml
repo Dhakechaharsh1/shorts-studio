@@ -1,64 +1,49 @@
-name: Daily Short
+name: Make videos
 on:
-  schedule: [{cron: '17 13 * * *'}]        # 8:17 or 9:17 am Toronto; videos go live at the times in config.json
+  push: {branches: [main], paths: ['episodes/**']}     # a new episode was written
+  schedule: [{cron: '17 13 * * *'}]                    # daily safety net, picks up anything missed
   workflow_dispatch:
     inputs:
-      episode: {description: 'Episode id (empty = next in line)', required: false}
-      privacy: {description: 'private = test upload', type: choice, options: [private, unlisted, public], default: private}
+      episode: {description: 'Episode ids (empty = everything without a video)', required: false}
 permissions: {contents: write}
 concurrency: studio
 jobs:
-  ready:                                   # daily runs wait quietly until YouTube is connected
-    runs-on: ubuntu-latest
-    outputs: {go: '${{ steps.c.outputs.go }}'}
-    steps:
-      - id: c
-        env: {T: '${{ secrets.YT_REFRESH_TOKEN }}', EV: '${{ github.event_name }}'}
-        run: |
-          if [ -n "$T" ] || [ "$EV" = workflow_dispatch ]; then echo go=yes >> "$GITHUB_OUTPUT"; else echo "::notice::YouTube is not connected yet. Add the three secrets (see README.md)."; fi
   make:
-    needs: ready
-    if: needs.ready.outputs.go == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 300
-    env:
-      STUDIO_MODELS: ${{ github.workspace }}/models
-      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    env: {STUDIO_MODELS: '${{ github.workspace }}/models', GH_TOKEN: '${{ github.token }}'}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: '3.12', cache: pip}
-      - uses: actions/setup-node@v4
-        with: {node-version: 22, cache: npm}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libvulkan1 mesa-vulkan-drivers
-      - run: pip install -q -r requirements.txt && npm ci --silent
-      - uses: actions/cache@v4
-        with: {path: models, key: kokoro-v1}
-      - name: Get the free voice model
-        run: |
-          mkdir -p models; cd models
-          for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -f $f ] || curl -sSfL -O https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
-      - name: Analyst and trend scout
-        continue-on-error: true
-        run: python tools/youtube.py scout; python tools/youtube.py learn
-      - name: Make the videos
-        id: make
+        with: {ref: main}
+      - name: Anything to make?
+        id: pick
         env: {PICK: '${{ inputs.episode }}'}
         run: |
-          IDS="${PICK:-$(python tools/pick.py)}"; [ -n "$IDS" ] || { echo "::error::No finished episode in the queue"; exit 1; }
-          OK=""; for e in $IDS; do ./make.sh "$e" && OK="$OK $e" || echo "::warning::$e did not pass"; done
-          [ -n "$OK" ] || exit 1; echo "ok=$OK" >> "$GITHUB_OUTPUT"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: {name: videos, if-no-files-found: ignore, path: 'out/*/ep*.mp4', retention-days: 14}
-      - name: Publish
-        if: env.YT_REFRESH_TOKEN != ''
-        env: {OK: '${{ steps.make.outputs.ok }}', PRIV: '${{ inputs.privacy }}'}
-        run: i=0; for e in $OK; do python tools/youtube.py publish "episodes/$e" --slot $i ${PRIV:+--privacy "$PRIV"}; i=$((i+1)); done
-      - name: Save the numbers
-        if: always()
+          IDS="${PICK:-$(python3 tools/pick.py)}"
+          echo "ids=$IDS" >> "$GITHUB_OUTPUT"
+          echo "To make = ${IDS:-nothing}"
+      - uses: actions/setup-python@v5
+        if: steps.pick.outputs.ids != ''
+        with: {python-version: '3.12', cache: pip}
+      - uses: actions/setup-node@v4
+        if: steps.pick.outputs.ids != ''
+        with: {node-version: 22, cache: npm}
+      - uses: actions/cache@v4
+        if: steps.pick.outputs.ids != ''
+        with: {path: models, key: kokoro-v1}
+      - name: Get the free tools
+        if: steps.pick.outputs.ids != ''
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libvulkan1 mesa-vulkan-drivers && ./setup.sh
+      - name: Make, check and put on the shelf
+        if: steps.pick.outputs.ids != ''
+        env: {IDS: '${{ steps.pick.outputs.ids }}'}
         run: |
-          git config user.name studio-bot; git config user.email studio-bot@users.noreply.github.com
-          mkdir -p data; git add data queue; git diff --cached --quiet || { git commit -qm "Studio log $(date +%F)"; git pull -q --rebase; git push -q; }
+          git config user.name studio-bot; git config user.email studio-bot@users.noreply.github.com; bad=0
+          for e in $IDS; do
+            [[ "$e" =~ ^ep[0-9]{3}-[a-z0-9-]+$ ]] || { echo "::error::bad episode id"; exit 1; }
+            if ./make.sh "$e"; then
+              gh release view "$e" >/dev/null 2>&1 || gh release create "$e" --title "$e" --notes "Finished Short, made automatically." --latest=false
+              gh release upload "$e" "out/$e/$e.mp4" --clobber
+              python tools/outbox.py add "$e"; git add data; git commit -qm "Video ready: $e"; git pull -q --rebase origin main; git push -q origin HEAD:main
+            else echo "::warning::$e did not pass the quality check"; bad=1; fi
+          done; exit $bad

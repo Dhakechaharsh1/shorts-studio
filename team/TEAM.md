@@ -6,13 +6,13 @@
 | Researcher | Checks every claim against at least two sources before it goes in the script | Claude, same session | small |
 | Writer | 55 to 60 second script: question, twist, mechanism, payoff, loop | Claude, same session | small |
 | 3D Animator | Builds the machine and the shots from the shared parts library | Claude writes it, the engine draws it | small + free |
-| Trend Scout | Finds which explainers are taking off this week | `tools/youtube.py scout` | free |
-| Analyst | Reads views, watch time and subscribers; re-ranks the topic queue every day | `tools/youtube.py learn` | free |
+| Trend Scout | Looks up which explainers are taking off this week | Claude, same session | small |
+| Analyst | Reads views and likes from Buffer; re-ranks the topic queue | `tools/learn.py` | free |
 | Voice | Reads the script and times every word | `tools/voice.py` (Kokoro) | free |
 | Sound | Makes all effects and a new music bed for each episode | `tools/sound.py` | free |
 | Editor | Captions, cut, loudness | `tools/edit.py` (ffmpeg) | free |
 | Quality Inspector | Blocks anything with a freeze, black gap, silence, bad loudness or no sources | `tools/qc.py` | free |
-| Publisher | Uploads and schedules the Short | `tools/youtube.py publish` | free |
+| Publisher | Schedules the Short on YouTube through Buffer | Buffer free plan | free |
 
-**Every night:** Director's session makes the next episode and pushes it.
-**Every morning:** GitHub re-ranks the queue from real results, renders, inspects, uploads and schedules.
+**Every night:** the Director schedules finished videos, reads the results, and writes the next episode.
+**Right after:** GitHub renders, inspects and shelves it. Buffer posts one a day.
