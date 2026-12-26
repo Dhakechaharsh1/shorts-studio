@@ -1,5 +1,5 @@
 // Parts library: ready-made, reusable props. New episodes add to this file, so each one gets easier to build.
-import {THREE,V,clamp,lerp,smooth,rng,hash,mat,glow,box,boxG,cyl,ball,caps,mesh,group,tubeG,plateG,ringPts,springG,instanced,mergeGeometries,textTex} from './core.js';
+import {THREE,V,clamp,lerp,smooth,rng,hash,mat,glow,box,boxG,cyl,ball,caps,mesh,group,tubeG,plateG,ringPts,springG,instanced,mergeGeometries,textTex,bake,fbm} from './core.js';
 
 export const HERO='#ff8a1c';                       // the one orange part the viewer should follow
 export function heroMat(kind='paint',o={}){const m=mat(kind,HERO,{metal:.05,rough:.5,emissive:new THREE.Color(HERO),emissiveIntensity:.12,...o});return m}
@@ -77,3 +77,34 @@ export function latticeBox(w,h,m,{leg=.11,bar=.055,bays=2,skip=[]}={}){const g=n
 // triangular truss along +x from 0 to len
 export function truss(len,w,h,m,{chord=.09,bar=.045,bay=1}={}){const g=new THREE.Group(),n=Math.round(len/bay);const A=x=>V(x,0,-w/2),B=x=>V(x,0,w/2),T=x=>V(x,h,0);g.add(strut(A(0),A(len),chord,m),strut(B(0),B(len),chord,m),strut(T(0),T(len),chord*1.15,m));for(let i=0;i<n;i++){const x0=i*len/n,x1=(i+1)*len/n,xm=(x0+x1)/2;[A,B].forEach(P=>g.add(strut(P(x0),T(xm),bar,m),strut(T(xm),P(x1),bar,m)));g.add(strut(A(x0),B(x0),bar,m),strut(i%2?A(x0):B(x0),i%2?B(x1):A(x1),bar*.8,m))}return g}
 export {strut};
+
+// ---------- water kit ----------
+// rippled water surface material; call userData.flow(t) every frame so the ripples drift
+export function waterMat(color='#1f93b5',o={}){const n=128,f=fbm(6,3,41),d=new Uint8Array(n*n*4),h=(x,y)=>f(((x+n)%n)/n,((y+n)%n)/n);for(let y=0;y<n;y++)for(let x=0;x<n;x++){const i=(y*n+x)*4,a=(h(x+1,y)-h(x-1,y))*9,b=(h(x,y+1)-h(x,y-1))*9,l=1/Math.hypot(a,b,1);d[i]=(-a*l*.5+.5)*255;d[i+1]=(-b*l*.5+.5)*255;d[i+2]=(l*.5+.5)*255;d[i+3]=255}
+  const t=new THREE.DataTexture(d,n,n,THREE.RGBAFormat);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.minFilter=THREE.LinearMipmapLinearFilter;t.magFilter=THREE.LinearFilter;t.generateMipmaps=true;t.needsUpdate=true;
+  const m=new THREE.MeshStandardMaterial({color,roughness:.16,metalness:.1,transparent:true,opacity:.86,normalMap:t,side:THREE.DoubleSide,...o});m.normalScale.set(.55,.55);m.userData.flow=s=>t.offset.set(s*.035,s*.022);return m}
+// pool of water with a cut front face. poly: footprint [[x,z]...]; cut: [[x,z],[x,z]] edges that show the inside. set(floorY, levelY)
+export function pool(poly,cut,top,face){const g=new THREE.Group();g.userData.noAO=true;const sh=new THREE.ShapeGeometry(new THREE.Shape(poly.map(p=>new THREE.Vector2(p[0],-p[1]))));sh.rotateX(-Math.PI/2);const uv=sh.attributes.uv,ps=sh.attributes.position;for(let i=0;i<uv.count;i++)uv.setXY(i,ps.getX(i)*.11,ps.getZ(i)*.11);const s=mesh(sh,top);s.castShadow=false;s.renderOrder=2;g.add(s);
+  const F=cut.map(([a,b])=>{const L=Math.hypot(b[0]-a[0],b[1]-a[1]),q=mesh(new THREE.PlaneGeometry(L,1),face,(a[0]+b[0])/2,0,(a[1]+b[1])/2,0,-Math.atan2(b[1]-a[1],b[0]-a[0]));q.castShadow=q.receiveShadow=false;q.renderOrder=1;g.add(q);return q});
+  g.userData.set=(y0,y1)=>{s.position.y=y1;F.forEach(q=>{q.scale.y=Math.max(.001,y1-y0);q.position.y=(y0+y1)/2})};g.userData.face=on=>F.forEach(q=>q.visible=on);return g}
+// flying water drops: same source format as Sparks
+export class Drops{constructor(max=300,color='#e9f8ff',r=.06){this.m=new THREE.InstancedMesh(new THREE.SphereGeometry(r,8,6),new THREE.MeshBasicMaterial({color}),max);this.m.frustumCulled=false;this.m.userData.noAO=true;this.m.castShadow=false;this.max=max;this.o=new THREE.Object3D()}
+  draw(t,src){let n=0;const o=this.o,v=V(0,0,0);for(const s of src){const rate=s.rate||120,life=s.life||.8;for(let i=Math.floor((t-life)*rate);i<=Math.floor(t*rate)&&n<this.max;i++){const b=i/rate,a=t-b;if(a<0||a>life)continue;const e=s.at(b);if(!e||hash(i*3.1+s.seed)>(e.on??1))continue;const sp=(s.speed||3)*(.5+.7*hash(i*5.3+s.seed)),k=(s.spread??.4)*2;v.copy(e.dir).multiplyScalar(sp).add(V(hash(i*7.7+s.seed)-.5,hash(i*9.1+s.seed)-.5,hash(i*11.3+s.seed)-.5).multiplyScalar(sp*k));o.position.copy(e.p).addScaledVector(v,a);o.position.y-=.5*(s.gravity??9)*a*a;o.scale.setScalar((s.size||1)*(.4+hash(i*2.3))*(1-.6*a/life));o.updateMatrix();this.m.setMatrixAt(n++,o.matrix)}}this.m.count=n;this.m.instanceMatrix.needsUpdate=true;this.m.visible=n>0}}
+// ship hull, bow at +x, waterline at y=0. L length, B half beam, F freeboard, D draft
+export function hullG(L=16,B=3,F=2,D=3.2,cols=['#1d7f8c','#f4f1ea','#8c2f3b']){const N=48,lv=[[F+.5,1],[F*.5,1],[.32,1],[.31,1],[.02,1],[0,1],[-D*.55,.985],[-D*.85,.9],[-D*.97,.7],[-D,0]],P=[],C=[],I=[],c=cols.map(k=>new THREE.Color(k));
+  const hb=u=>u<.05?.86+u*2.8:u<.66?1:Math.pow(Math.max(0,1-Math.pow((u-.66)/.34,2.1)),.72);
+  const M=lv.length*2-1;for(let i=0;i<=N;i++){const u=i/N;for(let j=0;j<M;j++){const k=j<lv.length?j:2*lv.length-2-j,s=j<lv.length?1:-1,[y,w]=lv[k],d=clamp((F-y)/(F+D)),uu=clamp(u+(u>.6?(u-.6)*.55*d:0)),x=-L/2+L*u-(u>.8?(u-.8)*5*d*1.3:0),yy=k===0?F+(u>.78?.55*smooth(.78,.86,u):0):y;P.push(x,yy,s*B*w*Math.max(.012,hb(uu)*(1-.18*d*smooth(.62,.95,u))));const q=k<3?c[0]:k<5?c[1]:c[2];C.push(q.r,q.g,q.b)}}
+  for(let i=0;i<N;i++)for(let j=0;j<M-1;j++){const a=i*M+j,b=a+M;I.push(a,a+1,b,b,a+1,b+1)}
+  const cap=[];for(let j=0;j<M;j++)cap.push(j);const base=P.length/3;for(let j=0;j<M;j++){P.push(P[j*3],P[j*3+1],P[j*3+2]);C.push(C[j*3],C[j*3+1],C[j*3+2])}for(let j=0;j<lv.length-1;j++){const a=base+j,b=base+M-1-j;I.push(a,b,a+1,b,b-1,a+1)}
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('color',new THREE.Float32BufferAttribute(C,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(new Float32Array(P.length/3*2),2));g.setIndex(I);g.computeVertexNormals();g.userData.hb=u=>B*hb(u);return g}
+// container ship toy. userData.deck = deck height
+export function containerShip({L=16,B=3,F=2,D=3.2,seed=5}={}){const g=new THREE.Group(),r=rng(seed),hg=hullG(L,B,F,D),hull=mesh(hg,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.5,side:THREE.DoubleSide}));hull.userData.keep=true;g.add(hull);
+  const pts=[];for(let i=0;i<=40;i++){const u=i/40;pts.push([-L/2+L*u,hg.userData.hb(u)*.97])}const deck=mesh(plateG([...pts,...pts.slice().reverse().map(p=>[p[0],-p[1]])],.06,0),mat('paint','#6d7f8c',{metal:.1}),0,F-.05,0,Math.PI/2);g.add(deck);
+  const wh=mat('plain','#f7f5ef',{rough:.6}),gl=mat('plain','#2c5a78',{metal:.4,rough:.12}),st=mat('steel','#b4bac4'),blue=mat('paint','#2b6cb0',{metal:.1}),hx=-L*.36,cl=mat('paint','#ffffff',{metal:.1,rough:.55}),pal=['#2b6cb0','#2a9d8f','#f2c230','#f4f1ea','#d9485a','#5aa9d6','#3f8f5b'],list=[];
+  g.add(box(1.7,3.4,B*1.55,wh,hx,F+1.7,0,.06),box(1.9,.9,B*1.95,wh,hx+.05,F+3.8,0,.08),box(.08,.42,B*1.8,gl,hx+1.0,F+3.9,0,.02),box(1.6,.42,.06,gl,hx,F+3.9,B*.98,.02),box(1.6,.42,.06,gl,hx,F+3.9,-B*.98,.02),box(1.0,1.4,1.1,blue,hx-1.1,F+3.2,0,.1),box(1.02,.25,1.12,wh,hx-1.1,F+3.5,0,.05),cyl(.05,.05,1.5,st,hx,F+5,0,12),box(.1,.12,1.5,st,hx,F+5.2,0,.02));
+  for(let k=0;k<3;k++)for(let i=0;i<4;i++){[1,-1].forEach(s=>g.add(box(.3,.3,.04,gl,hx-.55+i*.38,F+.7+k*.85,s*B*.78,.01)));g.add(box(.04,.34,.5,gl,hx+.86,F+.7+k*.85,-1.5+i,.01))}
+  const n=Math.floor((L*.56)/1.62);for(let i=0;i<n;i++)for(let j=0;j<5;j++){const hh=2+(r()*2.2|0);for(let k=0;k<hh;k++)list.push({p:[hx+1.95+i*1.62,F+.42+k*.74,(j-2)*(B*.375)],c:pal[r()*pal.length|0]})}g.add(instanced(boxG(1.52,.7,B*.355,.025),cl,list));
+  const bx=L/2-1.0;g.add(cyl(.05,.07,1.9,st,bx-.35,F+1,0,12),ball(.09,glow('#fff3c4',1.3),bx-.35,F+2,0,12));bake(g,99);g.userData.deck=F;return g}
+// one leaf of a V-shaped lock door. hinge at the origin, reaches along +x, ribs on the side `s` (±1) of z
+export function gateLeaf(len,h,s=1,m=heroMat('paint')){const g=new THREE.Group(),n=Math.max(3,Math.round(h/1.25)),st=mat('steel','#e3e7ee',{rough:.35});g.add(box(len,h,.24,m,len/2,h/2,0,.03),cyl(.26,.26,h+.1,m,0,h/2,0,28),box(.3,h,.46,m,len-.15,h/2,s*.06,.04));for(let i=0;i<=n;i++)g.add(box(len-.1,.13,.42,m,len/2,clamp(i/n*h,.07,h-.07),s*.2,.02));for(let i=1;i<4;i++)g.add(box(.13,h,.34,m,len*i/4,h/2,s*.17,.02));
+  g.add(box(len,.07,.62,st,len/2,h+.04,0,.01));for(let i=0;i<=5;i++)g.add(box(.04,.6,.04,st,.1+(len-.2)*i/5,h+.36,-s*.27,0));[.36,.64].forEach(y=>g.add(box(len,.04,.04,st,len/2,h+y,-s*.27,0)));return bake(g,99)}

@@ -2,9 +2,9 @@
  {
   "title": "How Does a Canal Lift a Whole Ship Uphill?",
   "category": "ships",
-  "episode": null,
+  "episode": "ep003-canal-lock",
   "base": 9.2,
-  "status": "idea",
+  "status": "ready",
   "score": 9.2
  },
  {
@@ -238,5 +238,21 @@
   "base": 9.4,
   "status": "done",
   "score": 9.4
+ },
+ {
+  "title": "How Does a Dam Stop Itself From Overflowing?",
+  "category": "construction",
+  "episode": null,
+  "base": 8.6,
+  "status": "idea",
+  "score": 8.6
+ },
+ {
+  "title": "How Does a Drawbridge Lift a Whole Road?",
+  "category": "city",
+  "episode": null,
+  "base": 8.7,
+  "status": "idea",
+  "score": 8.7
  }
 ]

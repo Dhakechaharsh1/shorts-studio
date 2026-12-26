@@ -1,0 +1,34 @@
+{
+  "id": "ep003-canal-lock", "status": "ready",
+  "title": "How Does a Canal Lift a Whole Ship Uphill?",
+  "category": "ships",
+  "voice": "af_heart", "speed": 1.04, "gap": 0.2,
+  "lines": [
+    {"shot": "hook",    "text": "A canal can lift this entire ship uphill,"},
+    {"shot": "nopump",  "text": "and it doesn't use a single pump."},
+    {"shot": "climb",   "text": "On the Panama Canal, the climb is eighty-five feet."},
+    {"shot": "enter",   "text": "So the ship slides into a concrete box, and two huge doors swing shut behind it."},
+    {"shot": "valve",   "text": "Then a valve opens."},
+    {"shot": "tunnel",  "text": "Water from the pool above rushes through tunnels twenty feet wide, hidden in the walls,"},
+    {"shot": "holes",   "text": "and bursts up through holes in the floor."},
+    {"shot": "rise",    "text": "The water rises, and the ship floats up with it."},
+    {"shot": "higher",  "text": "About ten minutes later, it's almost thirty feet higher."},
+    {"shot": "wall",    "text": "But now those doors hold back a wall of water. Why don't they burst open?"},
+    {"shot": "vee",     "text": "Here's the clever part. They don't close flat. They meet in a V, pointing at the high side."},
+    {"shot": "squeeze", "text": "So the harder the water pushes, the tighter they squeeze together."},
+    {"shot": "level",   "text": "They can't open until the water is level on both sides."},
+    {"shot": "open",    "text": "Then the front doors swing open, and the ship moves into the next box."},
+    {"shot": "steps",   "text": "Three boxes, three steps, and it's sailing on the lake."},
+    {"shot": "down",    "text": "To come back down, just let the water out."},
+    {"shot": "outro",   "text": "All that lifting, just from water running downhill. That's how"}
+  ],
+  "emphasis": ["entire", "uphill", "pump", "eighty-five", "box", "doors", "shut", "valve", "tunnels", "twenty", "floor", "rises", "floats", "thirty", "wall", "burst", "V", "harder", "tighter", "level", "open", "three", "lake", "out", "downhill"],
+  "description": "Ships crossing Panama climb 85 feet over land with no pumps at all. The trick is a concrete box, a tunnel in the wall, and a pair of doors that the water itself holds shut.",
+  "tags": ["canal lock", "how canal locks work", "panama canal", "ships", "miter gate", "engineering explained", "how it works", "3d animation"],
+  "sources": [
+    {"title": "Panama Canal locks (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Panama_Canal_locks"},
+    {"title": "How the Water Locks of Panama Canal Work (Marine Insight)", "url": "https://www.marineinsight.com/guidelines/how-the-water-locks-of-panama-canal-work/"},
+    {"title": "How Do Canal Locks Work? (Practical Engineering)", "url": "https://practical.engineering/blog/2020/4/7/how-do-canal-locks-work"}
+  ],
+  "facts": ["total lift 85 ft / 26 m; Gatun does it in three steps, about 28 ft each", "water is moved by gravity through culverts 18 to 22 ft wide in the walls, then up through openings in the chamber floor", "a chamber can fill in about ten minutes", "gates close in a V pointing upstream; the higher water presses the two leaves together, and they open only when levels are equal"]
+}
