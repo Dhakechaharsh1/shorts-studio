@@ -20,5 +20,16 @@
   "youtube_category_id": "28",
   "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep002-tower-crane/ep002-tower-crane.mp4",
   "made_at": "2026-12-25T15:24:38+00:00"
+ },
+ {
+  "id": "ep003-canal-lock",
+  "buffer_post_id": null,
+  "live_at": null,
+  "title": "How Does a Canal Lift a Whole Ship Uphill?",
+  "category": "ships",
+  "text": "Ships crossing Panama climb 85 feet over land with no pumps at all. The trick is a concrete box, a tunnel in the wall, and a pair of doors that the water itself holds shut.\n\nSources: Panama Canal locks (Wikipedia); How the Water Locks of Panama Canal Work (Marine Insight); How Do Canal Locks Work? (Practical Engineering)\n\n3D animation made with code. Narration is a synthetic voice.\n\n#howitworks #engineering #shorts",
+  "youtube_category_id": "28",
+  "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep003-canal-lock/ep003-canal-lock.mp4",
+  "made_at": "2026-12-26T02:12:49+00:00"
  }
 ]
