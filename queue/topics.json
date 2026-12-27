@@ -1,13 +1,5 @@
 [
  {
-  "title": "How Does a Canal Lift a Whole Ship Uphill?",
-  "category": "ships",
-  "episode": "ep003-canal-lock",
-  "base": 9.2,
-  "status": "ready",
-  "score": 9.2
- },
- {
   "title": "How Do They Build a Bridge in the Middle of the Sea?",
   "category": "construction",
   "episode": null,
@@ -112,6 +104,14 @@
   "score": 8.7
  },
  {
+  "title": "How Does a Drawbridge Lift a Whole Road?",
+  "category": "city",
+  "episode": null,
+  "base": 8.7,
+  "status": "idea",
+  "score": 8.7
+ },
+ {
   "title": "How Does a Toilet Flush With No Electricity?",
   "category": "home",
   "episode": null,
@@ -122,6 +122,14 @@
  {
   "title": "How Does a Roller Coaster Stop Without Brake Pads?",
   "category": "everyday machines",
+  "episode": null,
+  "base": 8.6,
+  "status": "idea",
+  "score": 8.6
+ },
+ {
+  "title": "How Does a Dam Stop Itself From Overflowing?",
+  "category": "construction",
   "episode": null,
   "base": 8.6,
   "status": "idea",
@@ -240,19 +248,11 @@
   "score": 9.4
  },
  {
-  "title": "How Does a Dam Stop Itself From Overflowing?",
-  "category": "construction",
-  "episode": null,
-  "base": 8.6,
-  "status": "idea",
-  "score": 8.6
- },
- {
-  "title": "How Does a Drawbridge Lift a Whole Road?",
-  "category": "city",
-  "episode": null,
-  "base": 8.7,
-  "status": "idea",
-  "score": 8.7
+  "title": "How Does a Canal Lift a Whole Ship Uphill?",
+  "category": "ships",
+  "episode": "ep003-canal-lock",
+  "base": 9.2,
+  "status": "done",
+  "score": 9.2
  }
 ]
