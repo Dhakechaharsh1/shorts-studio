@@ -10,9 +10,9 @@
  {
   "title": "How Does a Seat Belt Know You're Crashing?",
   "category": "cars",
-  "episode": null,
+  "episode": "ep004-seat-belt",
   "base": 9.1,
-  "status": "idea",
+  "status": "ready",
   "score": 9.1
  },
  {
@@ -254,5 +254,21 @@
   "base": 9.2,
   "status": "done",
   "score": 9.2
+ },
+ {
+  "title": "How Does an Airbag Fill Before You Blink?",
+  "category": "cars",
+  "episode": null,
+  "base": 8.7,
+  "status": "idea",
+  "score": 8.7
+ },
+ {
+  "title": "How Does a Rock Climber's Rope Catch Itself?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 8.0,
+  "status": "idea",
+  "score": 8.0
  }
 ]

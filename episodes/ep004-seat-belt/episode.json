@@ -1,0 +1,34 @@
+{
+  "id": "ep004-seat-belt", "status": "ready",
+  "title": "How Does a Seat Belt Know You're Crashing?",
+  "category": "cars",
+  "voice": "af_heart", "speed": 1.04, "gap": 0.2,
+  "lines": [
+    {"shot": "hook",   "text": "When a car crashes, your seat belt has one inch to lock."},
+    {"shot": "chip",   "text": "And the thing that locks it isn't a computer."},
+    {"shot": "ball",   "text": "In many cars, it's a loose steel ball."},
+    {"shot": "lean",   "text": "Most days, the belt lets you lean and reach as far as you like,"},
+    {"shot": "spool",  "text": "because it's wound on a spool, with a gentle spring."},
+    {"shot": "cup",    "text": "Down beside that spool, the ball sits in a little cup."},
+    {"shot": "crash",  "text": "Then the car hits something. The car stops, but the ball keeps going."},
+    {"shot": "roll",   "text": "It rolls up the side of the cup and lifts a tiny lever,"},
+    {"shot": "teeth",  "text": "straight into the teeth of a wheel on the spool."},
+    {"shot": "jam",    "text": "The wheel jams, the spool locks, and the belt holds."},
+    {"shot": "inch",   "text": "All before one inch can slip out."},
+    {"shot": "clever", "text": "Here's the clever part. The ball feels tilt, too."},
+    {"shot": "tip",    "text": "Tip the car past forty-five degrees, and the belt has to lock. No crash needed."},
+    {"shot": "yank",   "text": "Yank it too fast? A second trigger feels the spool spin."},
+    {"shot": "home",   "text": "When things calm down, the ball rolls home, and the belt runs free."},
+    {"shot": "outro",  "text": "It rides along on every trip, just waiting for the moment"}
+  ],
+  "emphasis": ["crashes", "one", "inch", "lock", "computer", "steel", "ball", "lean", "reach", "spool", "spring", "cup", "hits", "stops", "going", "rolls", "lever", "teeth", "jams", "locks", "holds", "clever", "tilt", "forty-five", "crash", "yank", "second", "spin", "home", "free", "every"],
+  "description": "A seat belt lets you lean and wiggle all day, then grabs in an instant. In many cars the thing that locks it is a loose steel ball sitting in a tiny cup. Here is how it works.",
+  "tags": ["seat belt", "how seat belts work", "seat belt lock", "retractor", "car safety", "engineering explained", "how it works", "3d animation"],
+  "sources": [
+    {"title": "How Seat Belts Work (HowStuffWorks)", "url": "https://auto.howstuffworks.com/car-driving-safety/safety-regulatory-devices/seatbelt.htm/printable"},
+    {"title": "Standard No. 209, Seat belt assemblies (US Code of Federal Regulations)", "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.209"},
+    {"title": "Seat belt retractor with inertia sensor, CA 2361343 (Canadian Patents Database)", "url": "https://brevets-patents.ic.gc.ca/opic-cipo/cpd/eng/patent/2361343/summary.html"},
+    {"title": "Seat belt retractor with two triggers, US 3918658 (Google Patents)", "url": "https://patents.google.com/patent/US3918658A/enExample"}
+  ],
+  "facts": ["US standard 209: an emergency-locking retractor must lock before 25 mm (one inch) of belt pays out at 0.7 g", "US standard 209: it must lock when tilted more than 45 degrees, and must not lock at 15 degrees or less", "belt is wound on a spool; a spring turns the spool to reel in slack", "an inertia weight (pendulum, ball or similar) moves on when the car slows, lifts a lever, and the lever catches a toothed wheel on the spool", "a second system feels the belt being jerked: a centrifugal part swings out when the spool spins fast", "some cars add electronic pretensioners; the script only says the lock itself is not a computer"]
+}
