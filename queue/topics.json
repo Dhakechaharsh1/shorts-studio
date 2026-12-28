@@ -8,14 +8,6 @@
   "score": 9.1
  },
  {
-  "title": "How Does a Seat Belt Know You're Crashing?",
-  "category": "cars",
-  "episode": "ep004-seat-belt",
-  "base": 9.1,
-  "status": "ready",
-  "score": 9.1
- },
- {
   "title": "How Does a Gas Pump Know When Your Tank Is Full?",
   "category": "cars",
   "episode": null,
@@ -112,6 +104,14 @@
   "score": 8.7
  },
  {
+  "title": "How Does an Airbag Fill Before You Blink?",
+  "category": "cars",
+  "episode": null,
+  "base": 8.7,
+  "status": "idea",
+  "score": 8.7
+ },
+ {
   "title": "How Does a Toilet Flush With No Electricity?",
   "category": "home",
   "episode": null,
@@ -192,6 +192,14 @@
   "score": 8.2
  },
  {
+  "title": "How Does a Rock Climber's Rope Catch Itself?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 8.0,
+  "status": "idea",
+  "score": 8.0
+ },
+ {
   "title": "How Does a Zipper Actually Hold?",
   "category": "everyday machines",
   "episode": null,
@@ -256,19 +264,11 @@
   "score": 9.2
  },
  {
-  "title": "How Does an Airbag Fill Before You Blink?",
+  "title": "How Does a Seat Belt Know You're Crashing?",
   "category": "cars",
-  "episode": null,
-  "base": 8.7,
-  "status": "idea",
-  "score": 8.7
- },
- {
-  "title": "How Does a Rock Climber's Rope Catch Itself?",
-  "category": "everyday machines",
-  "episode": null,
-  "base": 8.0,
-  "status": "idea",
-  "score": 8.0
+  "episode": "ep004-seat-belt",
+  "base": 9.1,
+  "status": "done",
+  "score": 9.1
  }
 ]
