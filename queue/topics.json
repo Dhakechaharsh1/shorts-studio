@@ -2,9 +2,9 @@
  {
   "title": "How Do They Build a Bridge in the Middle of the Sea?",
   "category": "construction",
-  "episode": null,
+  "episode": "ep005-sea-bridge",
   "base": 9.1,
-  "status": "idea",
+  "status": "ready",
   "score": 9.1
  },
  {
@@ -270,5 +270,21 @@
   "base": 9.1,
   "status": "done",
   "score": 9.1
+ },
+ {
+  "title": "How Do You Sink a Tunnel Under the Sea in Pieces?",
+  "category": "construction",
+  "episode": null,
+  "base": 8.7,
+  "status": "idea",
+  "score": 8.7
+ },
+ {
+  "title": "How Does a Ship Lay a Cable Across the Whole Ocean?",
+  "category": "ships",
+  "episode": null,
+  "base": 8.6,
+  "status": "idea",
+  "score": 8.6
  }
 ]

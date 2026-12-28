@@ -1,0 +1,35 @@
+{
+  "id": "ep005-sea-bridge", "status": "ready",
+  "title": "How Do They Build a Bridge in the Middle of the Sea?",
+  "category": "construction",
+  "voice": "af_heart", "speed": 1.04, "gap": 0.2,
+  "lines": [
+    {"shot": "hook",   "text": "This worker is standing on the bottom of the sea, and his boots are dry."},
+    {"shot": "hole",   "text": "To build a bridge here, they first made a hole in the water."},
+    {"shot": "sheets", "text": "Steel sheets get hammered into the seabed, one by one."},
+    {"shot": "lock",   "text": "Their edges hook together into one giant box."},
+    {"shot": "notyet", "text": "So just pump it dry? Not yet."},
+    {"shot": "push",   "text": "Thirty feet down, the sea pushes with almost a ton on every square foot."},
+    {"shot": "burst",  "text": "It would squeeze the walls, and burst up through the floor."},
+    {"shot": "plug",   "text": "So first they plug the floor, with the water still inside."},
+    {"shot": "pour",   "text": "A long pipe pours wet concrete onto the seabed."},
+    {"shot": "clever", "text": "Here's the clever part. Concrete doesn't need to dry."},
+    {"shot": "micro",  "text": "It hardens by reacting with water, so it sets fine down there."},
+    {"shot": "tip",    "text": "The pipe's tip stays buried, so nothing washes away."},
+    {"shot": "solid",  "text": "About five days later, it's a solid plug."},
+    {"shot": "drain",  "text": "Steel frames brace the walls, pumps switch on, and the sea drops, but only inside."},
+    {"shot": "build",  "text": "Now crews build the bridge's leg in dry air."},
+    {"shot": "flood",  "text": "Then they let the sea back in, and pull out the walls."},
+    {"shot": "outro",  "text": "So next time you drive across the sea, remember,"}
+  ],
+  "emphasis": ["bottom", "sea", "dry", "hole", "water", "steel", "hammered", "hook", "giant", "box", "pump", "not", "yet", "thirty", "ton", "squeeze", "burst", "plug", "pours", "concrete", "clever", "hardens", "reacting", "buried", "five", "days", "solid", "brace", "drops", "inside", "leg", "air", "back", "walls", "remember"],
+  "description": "To build a bridge leg in the sea, crews first make a hole in the water: a steel box called a cofferdam. The trick is plugging its floor with concrete that hardens underwater, before a single pump is switched on.",
+  "tags": ["cofferdam", "how bridges are built", "bridge construction", "underwater concrete", "bridge pier", "engineering explained", "how it works", "3d animation"],
+  "sources": [
+    {"title": "Foundation Manual, chapter 12: Cofferdams and Seal Courses (Caltrans)", "url": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/structureconstruction/foundation/sc-foundation-chapt12-a11y.pdf"},
+    {"title": "Lesson 4: Cofferdams (University of Washington)", "url": "https://www.slideshare.net/slideshow/lesson4-15752340/15752340"},
+    {"title": "Pouring Foundations Under Water (Indiana Public Media, A Moment of Science)", "url": "https://www.ipm.org/show/amomentofscience/2019-09-16/pouring-foundations-water"},
+    {"title": "How does pressure change with ocean depth? (NOAA)", "url": "https://oceanservice.noaa.gov/facts/pressure.html"}
+  ],
+  "facts": ["a cofferdam is a temporary wall that holds back water so work can happen inside; steel sheet piles have an interlock on each edge", "order for a bridge pier: drive sheets, dig while the box stays full of water, pour the underwater concrete seal, pump out, build the pier, flood the box, remove the sheets", "the seal slab is made heavy enough to resist the water pushing up from below", "the end of the pour pipe (tremie) must stay embedded in the fresh concrete", "Caltrans asks for at least 5 days of curing before pumping out", "cement sets by reacting chemically with water, not by the water drying off", "sea pressure rises 14.5 psi every 33 ft: at 30 ft that is about 13 psi, or about 1,900 lb on a square foot, just under one US ton", "walls are braced inside with wales and struts", "sheets are pulled out, or sometimes cut off below the finished pier", "in very deep water builders use other methods; the video shows the classic shallow-water one"]
+}
