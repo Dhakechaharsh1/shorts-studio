@@ -53,5 +53,16 @@
   "youtube_category_id": "28",
   "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep005-sea-bridge/ep005-sea-bridge.mp4",
   "made_at": "2026-12-29T02:20:19+00:00"
+ },
+ {
+  "id": "ep006-gas-pump",
+  "buffer_post_id": null,
+  "live_at": null,
+  "title": "How Does a Gas Pump Know When Your Tank Is Full?",
+  "category": "cars",
+  "text": "A gas pump nozzle shuts itself off with no computer and no battery. The trick is a tiny hole near its tip that breathes in air, until the gas in your tank covers it. Here is the hidden tube, rubber skin and latch that go click.\n\nSources: How Does a Gas Pump Know When to Stop? (HowStuffWorks); How the Venturi effect enables gas pump shutoffs and carburetors (Hagerty); Automatic shut-off nozzle, US 4031930 (Google Patents); How does the gas pump automatically shut off when the tank is full? (ScienceABC)\n\n3D animation made with code. Narration is a synthetic voice.\n\n#howitworks #engineering #shorts",
+  "youtube_category_id": "28",
+  "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep006-gas-pump/ep006-gas-pump.mp4",
+  "made_at": "2026-12-29T02:40:50+00:00"
  }
 ]
