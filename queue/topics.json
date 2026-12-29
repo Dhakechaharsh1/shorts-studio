@@ -10,9 +10,9 @@
  {
   "title": "How Does a Gas Pump Know When Your Tank Is Full?",
   "category": "cars",
-  "episode": null,
+  "episode": "ep006-gas-pump",
   "base": 9.0,
-  "status": "idea",
+  "status": "ready",
   "score": 9.0
  },
  {
@@ -112,6 +112,14 @@
   "score": 8.7
  },
  {
+  "title": "How Do You Sink a Tunnel Under the Sea in Pieces?",
+  "category": "construction",
+  "episode": null,
+  "base": 8.7,
+  "status": "idea",
+  "score": 8.7
+ },
+ {
   "title": "How Does a Toilet Flush With No Electricity?",
   "category": "home",
   "episode": null,
@@ -136,6 +144,14 @@
   "score": 8.6
  },
  {
+  "title": "How Does a Ship Lay a Cable Across the Whole Ocean?",
+  "category": "ships",
+  "episode": null,
+  "base": 8.6,
+  "status": "idea",
+  "score": 8.6
+ },
+ {
   "title": "How Does an Ejection Seat Clear the Tail?",
   "category": "aircraft",
   "episode": null,
@@ -154,6 +170,14 @@
  {
   "title": "How Does a Vending Machine Tell Fake Coins?",
   "category": "everyday machines",
+  "episode": null,
+  "base": 8.4,
+  "status": "idea",
+  "score": 8.4
+ },
+ {
+  "title": "How Does a Car Wash Know Where Your Car Is?",
+  "category": "cars",
   "episode": null,
   "base": 8.4,
   "status": "idea",
@@ -270,21 +294,5 @@
   "base": 9.1,
   "status": "done",
   "score": 9.1
- },
- {
-  "title": "How Do You Sink a Tunnel Under the Sea in Pieces?",
-  "category": "construction",
-  "episode": null,
-  "base": 8.7,
-  "status": "idea",
-  "score": 8.7
- },
- {
-  "title": "How Does a Ship Lay a Cable Across the Whole Ocean?",
-  "category": "ships",
-  "episode": null,
-  "base": 8.6,
-  "status": "idea",
-  "score": 8.6
  }
 ]
