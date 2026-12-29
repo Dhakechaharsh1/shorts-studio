@@ -42,5 +42,16 @@
   "youtube_category_id": "28",
   "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep004-seat-belt/ep004-seat-belt.mp4",
   "made_at": "2026-12-27T02:20:22+00:00"
+ },
+ {
+  "id": "ep005-sea-bridge",
+  "buffer_post_id": null,
+  "live_at": null,
+  "title": "How Do They Build a Bridge in the Middle of the Sea?",
+  "category": "construction",
+  "text": "To build a bridge leg in the sea, crews first make a hole in the water: a steel box called a cofferdam. The trick is plugging its floor with concrete that hardens underwater, before a single pump is switched on.\n\nSources: Foundation Manual, chapter 12: Cofferdams and Seal Courses (Caltrans); Lesson 4: Cofferdams (University of Washington); Pouring Foundations Under Water (Indiana Public Media, A Moment of Science); How does pressure change with ocean depth? (NOAA)\n\n3D animation made with code. Narration is a synthetic voice.\n\n#howitworks #engineering #shorts",
+  "youtube_category_id": "28",
+  "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep005-sea-bridge/ep005-sea-bridge.mp4",
+  "made_at": "2026-12-29T02:20:19+00:00"
  }
 ]
