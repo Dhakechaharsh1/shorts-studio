@@ -4,7 +4,7 @@
   "category": "construction",
   "voice": "af_heart", "speed": 1.04, "gap": 0.2,
   "lines": [
-    {"shot": "hook",   "text": "This worker is standing on the bottom of the sea, and his boots are dry."},
+    {"shot": "hook",   "text": "This man is on the bottom of the sea, and his boots are dry."},
     {"shot": "hole",   "text": "To build a bridge here, they first made a hole in the water."},
     {"shot": "sheets", "text": "Steel sheets get hammered into the seabed, one by one."},
     {"shot": "lock",   "text": "Their edges hook together into one giant box."},

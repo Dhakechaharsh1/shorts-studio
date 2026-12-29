@@ -1,0 +1,35 @@
+{
+  "id": "ep006-gas-pump", "status": "ready",
+  "title": "How Does a Gas Pump Know When Your Tank Is Full?",
+  "category": "cars",
+  "voice": "af_heart", "speed": 1.04, "gap": 0.2,
+  "lines": [
+    {"shot": "hook",    "text": "Gas is about to spill out of this car. Then, click."},
+    {"shot": "nochip",  "text": "What stopped it has no computer, and no battery."},
+    {"shot": "hole",    "text": "It's just a tiny hole, near the tip of the nozzle."},
+    {"shot": "tube",    "text": "A thin tube runs from that hole, back up inside the handle."},
+    {"shot": "gap",     "text": "When you pump, the gas squeezes through a narrow gap,"},
+    {"shot": "suck",    "text": "and that rush makes suction, like sipping through a straw."},
+    {"shot": "breathe", "text": "So the whole time you fill up, the hole is breathing in air."},
+    {"shot": "cover",   "text": "Then the gas climbs, and covers the hole."},
+    {"shot": "choke",   "text": "Now the hole can't breathe, so the suction grabs something else."},
+    {"shot": "skin",    "text": "A rubber skin in the handle gets yanked up, and pulls a pin."},
+    {"shot": "clever",  "text": "Here's the clever part. You're still squeezing."},
+    {"shot": "pivot",   "text": "But that pin was locking the lever's pivot in place."},
+    {"shot": "drop",    "text": "Now the pivot drops, the lever goes limp,"},
+    {"shot": "slam",    "text": "and a spring slams the gas valve shut."},
+    {"shot": "early",   "text": "Ever had it click too early? Gas just splashed the hole."},
+    {"shot": "reset",   "text": "Let go, and a spring sets the whole trap again."},
+    {"shot": "outro",   "text": "So on every fill-up, there's one moment when"}
+  ],
+  "emphasis": ["spill", "click", "computer", "battery", "tiny", "hole", "tube", "handle", "squeezes", "narrow", "suction", "straw", "breathing", "air", "climbs", "covers", "breathe", "grabs", "rubber", "skin", "yanked", "pin", "clever", "squeezing", "pivot", "drops", "limp", "slams", "shut", "early", "splashed", "trap", "moment"],
+  "description": "A gas pump nozzle shuts itself off with no computer and no battery. The trick is a tiny hole near its tip that breathes in air, until the gas in your tank covers it. Here is the hidden tube, rubber skin and latch that go click.",
+  "tags": ["gas pump", "how gas pumps work", "gas nozzle", "automatic shut off", "venturi effect", "engineering explained", "how it works", "3d animation"],
+  "sources": [
+    {"title": "How Does a Gas Pump Know When to Stop? (HowStuffWorks)", "url": "https://auto.howstuffworks.com/question25.htm"},
+    {"title": "How the Venturi effect enables gas pump shutoffs and carburetors (Hagerty)", "url": "https://www.hagerty.com/media/maintenance-and-tech/how-the-venturi-effect-enables-gas-pump-shutoffs-and-carburetors/"},
+    {"title": "Automatic shut-off nozzle, US 4031930 (Google Patents)", "url": "https://patents.google.com/patent/US4031930"},
+    {"title": "How does the gas pump automatically shut off when the tank is full? (ScienceABC)", "url": "https://www.scienceabc.com/pure-sciences/how-does-the-gas-pump-automatically-shut-off-when-the-tank-is-full.html"}
+  ],
+  "facts": ["a small hole near the nozzle tip is joined by a thin tube to the handle (HowStuffWorks)", "fuel rushing past a narrow gap makes low pressure (Venturi effect), which draws air through the hole", "the process is purely mechanical", "when fuel covers the hole the vacuum rises and lifts a rubber diaphragm and its latch pin (US 4031930)", "the pin holds small balls outward on a shoulder; when it lifts, the balls move in and the plunger that the lever pivots on drops", "the lever loses its pivot, so the spring closes the main valve even while the hand still squeezes", "early clicks often come from gas splashing onto the hole (ScienceABC)", "another spring returns the plunger when the lever is released"]
+}
