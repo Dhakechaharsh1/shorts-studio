@@ -10,12 +10,19 @@ def save(x): os.makedirs("data", exist_ok=True); json.dump(x, open(P, "w"), inde
 def text(ep):       # YouTube blocks links in descriptions on unverified channels, so sources are listed by name
     src = "; ".join(s["title"] for s in ep.get("sources", []))
     return f"{ep['description']}\n\nSources: {src}\n\n3D animation made with code. Narration is a synthetic voice.\n\n{' '.join(CFG['hashtags'])}"
+GAP, LATEST = dt.timedelta(hours=24, minutes=3), dt.time(21, 0)      # Buffer's free plan sends 1 Short per 24 hours, so each post goes 3 minutes later than the last; past 21:00 it skips a day and starts again at the normal time
 def slots(taken, n, now=None):
-    now = now or dt.datetime.now(TZ); day = now.date(); out = []; times = sorted(CFG["publish_times"][:CFG["videos_per_day"]])
+    now = now or dt.datetime.now(TZ); day = now.date(); out = []; times = sorted(CFG["publish_times"][:CFG["videos_per_day"]]); last = max((dt.datetime.fromisoformat(s) for s in taken), default=None)
     while len(out) < n:
         for t in times:
-            h, m = map(int, t.split(":")); x = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=TZ); s = x.isoformat()
-            if x > now + dt.timedelta(minutes=30) and s not in taken and len(out) < n: out.append(s)
+            h, m = map(int, t.split(":")); x = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=TZ)
+            if CFG["videos_per_day"] == 1 and last:
+                e = (last.astimezone(dt.timezone.utc) + GAP).astimezone(TZ)
+                if e > x:
+                    if e.date() != day or e.time() > LATEST: continue
+                    x = e
+            s = x.isoformat()
+            if x > now + dt.timedelta(minutes=30) and s not in taken and len(out) < n: out.append(s); last = x
         day += dt.timedelta(days=1)
     return out
 def main(a):
