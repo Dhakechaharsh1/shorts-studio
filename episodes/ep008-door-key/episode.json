@@ -1,0 +1,105 @@
+{
+ "id": "ep008-door-key",
+ "status": "ready",
+ "title": "How Does a Key Know Which Lock It Fits?",
+ "category": "everyday machines",
+ "voice": "af_heart",
+ "speed": 1.04,
+ "gap": 0.2,
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "Your neighbor's key slides right into your door."
+  },
+  {
+   "shot": "stuck",
+   "text": "But it won't turn. Not even a little."
+  },
+  {
+   "shot": "inside",
+   "text": "Inside the lock, five little stacks of pins are in the way."
+  },
+  {
+   "shot": "stack",
+   "text": "Each stack is two pins, pushed down by a spring."
+  },
+  {
+   "shot": "jam",
+   "text": "The orange ones poke across the edge, so the middle can't spin."
+  },
+  {
+   "shot": "right",
+   "text": "Now, slide in the right key."
+  },
+  {
+   "shot": "bumps",
+   "text": "Its bumps lift every stack to a different height."
+  },
+  {
+   "shot": "clever",
+   "text": "Here's the clever part. All five gaps land on one straight line."
+  },
+  {
+   "shot": "turn",
+   "text": "So the pins split, the middle turns,"
+  },
+  {
+   "shot": "bolt",
+   "text": "and the bolt slides back."
+  },
+  {
+   "shot": "wrong",
+   "text": "If just one bump is wrong, it stays locked."
+  },
+  {
+   "shot": "outro",
+   "text": "So relax, even if"
+  }
+ ],
+ "emphasis": [
+  "neighbor's",
+  "turn",
+  "five",
+  "spring",
+  "orange",
+  "right",
+  "bumps",
+  "clever",
+  "straight",
+  "split",
+  "bolt",
+  "one",
+  "relax"
+ ],
+ "description": "Two keys can slide into the same lock, but only one turns it. The trick is five little stacks of pins, and a key whose bumps line up every gap at once. Here is what happens inside your front door.",
+ "tags": [
+  "how it works",
+  "lock and key",
+  "pin tumbler lock",
+  "how locks work",
+  "door lock",
+  "how keys work",
+  "engineering",
+  "3d animation",
+  "everyday machines",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Pin tumbler lock (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pin_tumbler_lock"
+  },
+  {
+   "title": "How a cylinder lock works (HowStuffWorks)",
+   "url": "https://home.howstuffworks.com/home-improvement/household-safety/lock-picking1.htm"
+  }
+ ],
+ "facts": [
+  "a plug turns inside a housing, and pins sit in shafts that cross from one into the other",
+  "there are usually five or six stacks; each has a key pin below and a driver pin above, pushed down by a spring",
+  "the plug can only turn when no pin crosses the shear line between plug and housing",
+  "the right key's cuts lift each stack so the gap between its two pins sits exactly on that line",
+  "with the wrong key or no key, pins cross the line and block the plug",
+  "a cam at the back of the plug pulls the bolt back"
+ ]
+}
