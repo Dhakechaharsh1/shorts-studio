@@ -51,6 +51,7 @@ def upload(tok, b, live):
     return v["id"]
 
 def post():
+    stats()                                               # first learn what is already public, so free days are right
     tok = token(); ch = channel(tok); there = uploads(tok, ch); box = outbox.load(); w = [b for b in box if not b["buffer_post_id"]]
     if not w: return print("nothing waiting")
     soon = dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=30); fixed = lambda b: b["live_at"] and dt.datetime.fromisoformat(b["live_at"]) > soon      # a video that already has a time keeps it
@@ -63,8 +64,14 @@ def stats():
     tok = token(); there = uploads(tok, channel(tok)); ids = {there[b["title"]]: b["id"] for b in outbox.load() if b["title"] in there}
     if not ids: return print("no videos to count yet")
     out = {}
-    for v in get(tok, "videos", part="statistics,status", id=",".join(ids)).get("items", []):
+    items = get(tok, "videos", part="snippet,statistics,status", id=",".join(ids)).get("items", [])
+    for v in items:
         if v["status"]["privacyStatus"] == "public": s = v["statistics"]; out[ids[v["id"]]] = {k: int(s[f]) for k, f in (("views", "viewCount"), ("likes", "likeCount"), ("comments", "commentCount")) if f in s}
+    box = outbox.load(); now = dt.datetime.now(dt.timezone.utc)      # made public by hand before its time? then remember the real time, so its day is free again
+    pub = {ids[v["id"]]: v["snippet"]["publishedAt"] for v in items if v["status"]["privacyStatus"] == "public"}
+    for b in box:
+        if b["id"] in pub and (not b["live_at"] or dt.datetime.fromisoformat(b["live_at"]) > now): b["live_at"] = dt.datetime.fromisoformat(pub[b["id"]].replace("Z", "+00:00")).astimezone(outbox.TZ).isoformat(); print(b["id"], "is already public")
+    outbox.save(box)
     json.dump(out, open("data/stats.json", "w")); print("counted", len(out), "videos")
 
 def login():
