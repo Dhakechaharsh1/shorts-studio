@@ -1,13 +1,5 @@
 [
  {
-  "title": "How Does a Helicopter Land With a Dead Engine?",
-  "category": "aircraft",
-  "episode": "ep007-helicopter",
-  "base": 9.0,
-  "status": "ready",
-  "score": 9.0
- },
- {
   "title": "How Does a Tunnel Boring Machine Never Get Stuck?",
   "category": "construction",
   "episode": null,
@@ -136,6 +128,14 @@
   "score": 8.6
  },
  {
+  "title": "How Does a Ski Lift Slow Down Just for You?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 8.6,
+  "status": "idea",
+  "score": 8.6
+ },
+ {
   "title": "How Does an Ejection Seat Clear the Tail?",
   "category": "aircraft",
   "episode": null,
@@ -146,6 +146,14 @@
  {
   "title": "How Does Water Reach the 50th Floor?",
   "category": "city",
+  "episode": null,
+  "base": 8.5,
+  "status": "idea",
+  "score": 8.5
+ },
+ {
+  "title": "How Does a Glider Stay Up With No Engine?",
+  "category": "aircraft",
   "episode": null,
   "base": 8.5,
   "status": "idea",
@@ -288,27 +296,19 @@
   "score": 9.1
  },
  {
+  "title": "How Does a Helicopter Land With a Dead Engine?",
+  "category": "aircraft",
+  "episode": "ep007-helicopter",
+  "base": 9.0,
+  "status": "done",
+  "score": 9.0
+ },
+ {
   "title": "How Does a Gas Pump Know When Your Tank Is Full?",
   "category": "cars",
   "episode": "ep006-gas-pump",
   "base": 9.0,
   "status": "done",
   "score": 9.0
- },
- {
-  "title": "How Does a Ski Lift Slow Down Just for You?",
-  "category": "everyday machines",
-  "episode": null,
-  "base": 8.6,
-  "status": "idea",
-  "score": 8.6
- },
- {
-  "title": "How Does a Glider Stay Up With No Engine?",
-  "category": "aircraft",
-  "episode": null,
-  "base": 8.5,
-  "status": "idea",
-  "score": 8.5
  }
 ]
