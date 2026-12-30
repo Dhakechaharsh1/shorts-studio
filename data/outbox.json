@@ -75,5 +75,16 @@
   "youtube_category_id": "28",
   "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep007-helicopter/ep007-helicopter.mp4",
   "made_at": "2026-12-30T03:06:24+00:00"
+ },
+ {
+  "id": "ep008-door-key",
+  "buffer_post_id": null,
+  "live_at": null,
+  "title": "How Does a Key Know Which Lock It Fits?",
+  "category": "everyday machines",
+  "text": "Two keys can slide into the same lock, but only one turns it. The trick is five little stacks of pins, and a key whose bumps line up every gap at once. Here is what happens inside your front door.\n\nSources: Pin tumbler lock (Wikipedia); How a cylinder lock works (HowStuffWorks)\n\n3D animation made with code. Narration is a synthetic voice.\n\n#howitworks #engineering #shorts",
+  "youtube_category_id": "28",
+  "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep008-door-key/ep008-door-key.mp4",
+  "made_at": "2026-12-30T03:59:13+00:00"
  }
 ]
