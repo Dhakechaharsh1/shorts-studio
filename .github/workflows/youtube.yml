@@ -1,0 +1,39 @@
+name: Post to YouTube
+# Does nothing until the three YT_ secrets exist (Settings > Secrets and variables > Actions).
+on:
+  workflow_run: {workflows: ['Make videos'], types: [completed], branches: [main]}   # right after a video is made
+  schedule: [{cron: '41 14 * * *'}]                                                   # daily safety net and view counts
+  workflow_dispatch:
+    inputs:
+      mode: {description: 'check = test the connection only, post = schedule waiting videos', type: choice, options: [check, post], default: check}
+permissions: {contents: write}
+concurrency: youtube
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      YT_CLIENT_ID: '${{ secrets.YT_CLIENT_ID }}'
+      YT_CLIENT_SECRET: '${{ secrets.YT_CLIENT_SECRET }}'
+      YT_REFRESH_TOKEN: '${{ secrets.YT_REFRESH_TOKEN }}'
+      MODE: "${{ inputs.mode || 'post' }}"
+    steps:
+      - name: Connected yet?
+        id: on
+        run: |
+          if [ -n "$YT_CLIENT_ID" ] && [ -n "$YT_CLIENT_SECRET" ] && [ -n "$YT_REFRESH_TOKEN" ]; then echo "yes=1" >> "$GITHUB_OUTPUT"; else echo "YouTube is not connected yet, nothing to do."; [ "$MODE" != check ]; fi
+      - uses: actions/checkout@v4
+        if: steps.on.outputs.yes
+        with: {ref: main}
+      - name: Check the channel
+        if: steps.on.outputs.yes
+        run: python3 tools/youtube.py check
+      - name: Schedule waiting videos and count views
+        if: steps.on.outputs.yes && env.MODE == 'post'
+        run: |
+          git config user.name studio-bot; git config user.email studio-bot@users.noreply.github.com
+          bad=0; python3 tools/youtube.py post || bad=1
+          python3 tools/youtube.py stats && python3 tools/learn.py || bad=1
+          git add data queue
+          if ! git diff --cached --quiet; then git commit -qm "YouTube: scheduled videos and view counts"; git pull -q --rebase origin main; git push -q origin HEAD:main; fi
+          exit $bad
