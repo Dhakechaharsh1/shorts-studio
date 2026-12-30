@@ -1,13 +1,5 @@
 [
  {
-  "title": "How Does a Key Know Which Lock It Fits?",
-  "category": "everyday machines",
-  "episode": "ep008-door-key",
-  "base": 8.8,
-  "status": "ready",
-  "score": 8.8
- },
- {
   "title": "How Does a Tunnel Boring Machine Never Get Stuck?",
   "category": "construction",
   "episode": null,
@@ -318,5 +310,13 @@
   "base": 9.0,
   "status": "done",
   "score": 9.0
+ },
+ {
+  "title": "How Does a Key Know Which Lock It Fits?",
+  "category": "everyday machines",
+  "episode": "ep008-door-key",
+  "base": 8.8,
+  "status": "done",
+  "score": 8.8
  }
 ]
