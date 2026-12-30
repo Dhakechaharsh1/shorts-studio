@@ -1,0 +1,35 @@
+{
+  "id": "ep007-helicopter", "status": "ready",
+  "title": "How Does a Helicopter Land With a Dead Engine?",
+  "category": "aircraft",
+  "voice": "af_heart", "speed": 1.04, "gap": 0.2,
+  "lines": [
+    {"shot": "hook",     "text": "A helicopter's engine dies, a thousand feet up."},
+    {"shot": "rock",     "text": "You'd think it drops like a rock. It doesn't."},
+    {"shot": "blades",   "text": "The engine is dead, but the blades keep spinning."},
+    {"shot": "clutch",   "text": "They're joined by a one-way clutch, and it just let go."},
+    {"shot": "bike",     "text": "Like a bike. Stop pedaling, and the wheels keep rolling."},
+    {"shot": "lever",    "text": "But the blades are slowing down. So the pilot drops a lever,"},
+    {"shot": "flat",     "text": "and every blade tilts almost flat."},
+    {"shot": "wind",     "text": "Now the helicopter sinks, and air rushes up through the blades."},
+    {"shot": "pinwheel", "text": "That wind keeps them spinning, like a pinwheel."},
+    {"shot": "glide",    "text": "So it isn't falling. It's gliding, and the pilot can steer."},
+    {"shot": "clever",   "text": "Here's the clever part. Those heavy blades are storing energy."},
+    {"shot": "flare",    "text": "Close to the ground, the pilot tips the nose up to slow down,"},
+    {"shot": "pull",     "text": "then pulls that lever back up."},
+    {"shot": "bite",     "text": "The blades bite the air, and spend it all in one big push."},
+    {"shot": "land",     "text": "And it sets down gently, with no engine at all."},
+    {"shot": "record",   "text": "One helicopter did this from over forty thousand feet."},
+    {"shot": "outro",    "text": "Pilots practice this, for the day"}
+  ],
+  "emphasis": ["dies", "rock", "spinning", "one-way", "rolling", "lever", "flat", "up", "pinwheel", "gliding", "clever", "energy", "nose", "push", "gently", "forty"],
+  "description": "When a helicopter's engine quits, it does not drop. A one-way clutch sets the blades free, the air rushing up keeps them spinning, and the pilot saves that spin for one last push at the ground. It is called autorotation. Here is how it works.",
+  "tags": ["how it works", "helicopter", "autorotation", "helicopter engine failure", "how helicopters fly", "rotor blades", "freewheeling unit", "engineering", "3d animation", "aircraft", "shorts"],
+  "sources": [
+    {"title": "Helicopter Flying Handbook, chapter 11: Helicopter Emergencies and Hazards (FAA)", "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf"},
+    {"title": "What Happens If a Helicopter Engine Fails? (Pilot Institute)", "url": "https://pilotinstitute.com/helicopter-engine-failure/"},
+    {"title": "Autorotation (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Autorotation"},
+    {"title": "FAI Celebrates Anniversary Of 50-Year-Old Altitude Record (AVweb)", "url": "https://avweb.com/aviation-news/fai-celebrates-anniversary-of-50-year-old-altitude-record"}
+  ],
+  "facts": ["the freewheeling unit disengages the engine from the main rotor automatically when engine rpm is less than rotor rpm (FAA)", "the pilot lowers the collective lever at once, which cuts blade angle, lift and drag and starts a descent (FAA, Pilot Institute)", "the descent makes an upward flow of air through the rotor that keeps the rotor turning (FAA)", "it is a steerable glide: about 4 to 1 in one common light helicopter (Pilot Institute)", "a nose-up flare slows the helicopter close to the ground, at about 40 feet in that type (Pilot Institute)", "raising the lever at the end spends the kinetic energy stored in the rotor blades to cushion the landing (FAA)", "in June 1972 a helicopter passed 40,800 feet, its engine flamed out and it came down in autorotation (Wikipedia, AVweb)", "autorotation is a standard emergency procedure taught to helicopter pilots (Wikipedia)"]
+}
