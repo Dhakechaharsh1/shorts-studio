@@ -64,5 +64,16 @@
   "youtube_category_id": "28",
   "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep006-gas-pump/ep006-gas-pump.mp4",
   "made_at": "2026-12-29T02:40:50+00:00"
+ },
+ {
+  "id": "ep007-helicopter",
+  "buffer_post_id": null,
+  "live_at": null,
+  "title": "How Does a Helicopter Land With a Dead Engine?",
+  "category": "aircraft",
+  "text": "When a helicopter's engine quits, it does not drop. A one-way clutch sets the blades free, the air rushing up keeps them spinning, and the pilot saves that spin for one last push at the ground. It is called autorotation. Here is how it works.\n\nSources: Helicopter Flying Handbook, chapter 11: Helicopter Emergencies and Hazards (FAA); What Happens If a Helicopter Engine Fails? (Pilot Institute); Autorotation (Wikipedia); FAI Celebrates Anniversary Of 50-Year-Old Altitude Record (AVweb)\n\n3D animation made with code. Narration is a synthetic voice.\n\n#howitworks #engineering #shorts",
+  "youtube_category_id": "28",
+  "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep007-helicopter/ep007-helicopter.mp4",
+  "made_at": "2026-12-30T03:06:24+00:00"
  }
 ]
