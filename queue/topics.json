@@ -1,21 +1,5 @@
 [
  {
-  "title": "How Do They Build a Bridge in the Middle of the Sea?",
-  "category": "construction",
-  "episode": "ep005-sea-bridge",
-  "base": 9.1,
-  "status": "ready",
-  "score": 9.1
- },
- {
-  "title": "How Does a Gas Pump Know When Your Tank Is Full?",
-  "category": "cars",
-  "episode": "ep006-gas-pump",
-  "base": 9.0,
-  "status": "ready",
-  "score": 9.0
- },
- {
   "title": "How Does a Helicopter Land With a Dead Engine?",
   "category": "aircraft",
   "episode": null,
@@ -288,11 +272,27 @@
   "score": 9.2
  },
  {
+  "title": "How Do They Build a Bridge in the Middle of the Sea?",
+  "category": "construction",
+  "episode": "ep005-sea-bridge",
+  "base": 9.1,
+  "status": "done",
+  "score": 9.1
+ },
+ {
   "title": "How Does a Seat Belt Know You're Crashing?",
   "category": "cars",
   "episode": "ep004-seat-belt",
   "base": 9.1,
   "status": "done",
   "score": 9.1
+ },
+ {
+  "title": "How Does a Gas Pump Know When Your Tank Is Full?",
+  "category": "cars",
+  "episode": "ep006-gas-pump",
+  "base": 9.0,
+  "status": "done",
+  "score": 9.0
  }
 ]
