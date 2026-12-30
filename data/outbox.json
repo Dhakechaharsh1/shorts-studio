@@ -34,8 +34,8 @@
  },
  {
   "id": "ep004-seat-belt",
-  "buffer_post_id": "6b31be627b4f623d92b4e8c4",
-  "live_at": "2026-12-28T17:30:00-05:00",
+  "buffer_post_id": null,
+  "live_at": null,
   "title": "How Does a Seat Belt Know You're Crashing?",
   "category": "cars",
   "text": "A seat belt lets you lean and wiggle all day, then grabs in an instant. In many cars the thing that locks it is a loose steel ball sitting in a tiny cup. Here is how it works.\n\nSources: How Seat Belts Work (HowStuffWorks); Standard No. 209, Seat belt assemblies (US Code of Federal Regulations); Seat belt retractor with inertia sensor, CA 2361343 (Canadian Patents Database); Seat belt retractor with two triggers, US 3918658 (Google Patents)\n\n3D animation made with code. Narration is a synthetic voice.\n\n#howitworks #engineering #shorts",
@@ -45,7 +45,7 @@
  },
  {
   "id": "ep005-sea-bridge",
-  "buffer_post_id": "6b34622c816c717eb7695319",
+  "buffer_post_id": null,
   "live_at": "2026-12-30T17:30:00-05:00",
   "title": "How Do They Build a Bridge in the Middle of the Sea?",
   "category": "construction",
@@ -56,7 +56,7 @@
  },
  {
   "id": "ep006-gas-pump",
-  "buffer_post_id": "6b34622c2a68e87cc6a07668",
+  "buffer_post_id": null,
   "live_at": "2026-12-31T17:33:00-05:00",
   "title": "How Does a Gas Pump Know When Your Tank Is Full?",
   "category": "cars",

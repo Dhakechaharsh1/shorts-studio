@@ -53,7 +53,9 @@ def upload(tok, b, live):
 def post():
     tok = token(); ch = channel(tok); there = uploads(tok, ch); box = outbox.load(); w = [b for b in box if not b["buffer_post_id"]]
     if not w: return print("nothing waiting")
-    for b, live in list(zip(w, outbox.slots({x["live_at"] for x in box if x["live_at"]}, len(w))))[:MAX_PER_RUN]:
+    soon = dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=30); fixed = lambda b: b["live_at"] and dt.datetime.fromisoformat(b["live_at"]) > soon      # a video that already has a time keeps it
+    free = iter(outbox.slots({x["live_at"] for x in box if x["live_at"]}, sum(not fixed(b) for b in w)))
+    for b, live in [(b, b["live_at"] if fixed(b) else next(free)) for b in w][:MAX_PER_RUN]:
         v = there.get(b["title"]); print(b["id"], "is already on the channel, not posting it twice" if v else "uploading...", flush=True)
         outbox.main(["mark", b["id"], "yt:" + (v or upload(tok, b, live)), live])
 
