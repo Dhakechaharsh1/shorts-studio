@@ -1,0 +1,141 @@
+{
+ "id": "ep009-tunnel-machine",
+ "status": "ready",
+ "title": "How Does a Giant Tunnel Machine Push Itself Forward?",
+ "category": "construction",
+ "voice": "af_heart",
+ "speed": 1.04,
+ "gap": 0.2,
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "A giant drill is crawling under your street."
+  },
+  {
+   "shot": "surprise",
+   "text": "And it moves by pushing off a tunnel that isn't finished."
+  },
+  {
+   "shot": "wheel",
+   "text": "At the front, a wheel as tall as a house grinds the ground to bits."
+  },
+  {
+   "shot": "belt",
+   "text": "A belt carries the dirt out the back."
+  },
+  {
+   "shot": "shove",
+   "text": "But the wheel only bites if something shoves it, hard."
+  },
+  {
+   "shot": "empty",
+   "text": "And behind it? Just an empty hole."
+  },
+  {
+   "shot": "ring",
+   "text": "So it builds its own wall. Curved concrete blocks, locked into a ring."
+  },
+  {
+   "shot": "arms",
+   "text": "Then these orange arms press on that ring, and push."
+  },
+  {
+   "shot": "slide",
+   "text": "The ring can't slide back, so the machine slides forward."
+  },
+  {
+   "shot": "gap",
+   "text": "When the arms are fully out, they pull back, and leave a gap."
+  },
+  {
+   "shot": "clever",
+   "text": "Here's the clever part. That gap is just big enough for one more ring."
+  },
+  {
+   "shot": "build",
+   "text": "A spinning arm lifts in new blocks, one by one."
+  },
+  {
+   "shot": "wedge",
+   "text": "The last one is a wedge. It squeezes in and locks the rest."
+  },
+  {
+   "shot": "again",
+   "text": "Now there's a new wall to push on. Push, build, push, build."
+  },
+  {
+   "shot": "pace",
+   "text": "Some crawl about ten meters a day."
+  },
+  {
+   "shot": "train",
+   "text": "And every step leaves a finished tunnel behind."
+  },
+  {
+   "shot": "outro",
+   "text": "So if your coffee starts to shake, maybe"
+  }
+ ],
+ "emphasis": [
+  "giant",
+  "pushing",
+  "finished",
+  "house",
+  "bits",
+  "dirt",
+  "shoves",
+  "empty",
+  "ring",
+  "orange",
+  "push",
+  "forward",
+  "gap",
+  "clever",
+  "spinning",
+  "wedge",
+  "locks",
+  "build",
+  "ten",
+  "tunnel",
+  "coffee"
+ ],
+ "description": "A tunnel boring machine sits deep in the ground with nothing behind it to push on. So it builds its own wall, one concrete ring at a time, and shoves off it. Here is the push, build, push, build trick that digs tunnels under cities.",
+ "tags": [
+  "how it works",
+  "tunnel boring machine",
+  "tbm",
+  "how tunnels are built",
+  "subway tunnel",
+  "construction",
+  "engineering",
+  "3d animation",
+  "machines",
+  "shorts"
+ ],
+ "sources": [
+  {
+   "title": "Tunnel boring machine (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tunnel_boring_machine"
+  },
+  {
+   "title": "Tunnelling shield (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tunnelling_shield"
+  },
+  {
+   "title": "Tunnel boring machine fact sheet (Government of South Australia, T2D project)",
+   "url": "https://t2d.sa.gov.au/__data/assets/pdf_file/0009/1232964/fdc35ff2f5030963050fe4d12b4d86fd2ad9a3fb.pdf"
+  },
+  {
+   "title": "Tunnel boring machine parts (BOM Wiki)",
+   "url": "https://bomwiki.com/item/tunnel-boring-machine/"
+  }
+ ],
+ "facts": [
+  "hydraulic cylinders press against the newest concrete ring to push the machine forward (South Australia T2D fact sheet, Wikipedia)",
+  "after about 1.5 to 2 meters of digging, a new ring is built with the erector, a rotating arm that picks up precast segments (Wikipedia, Tunnelling shield)",
+  "the last segment, the key, is often wedge shaped and locks the others (Wikipedia)",
+  "single shield machines switch between cutting and ring building (Wikipedia)",
+  "the T2D machines are expected to progress about 8 to 10 meters per day; others are much faster, so the script says 'some' (South Australia T2D fact sheet)",
+  "the largest machines are over 17 meters across, so 'as tall as a house' is safe (Wikipedia)"
+ ]
+}

@@ -1,10 +1,10 @@
 [
  {
-  "title": "How Does a Tunnel Boring Machine Never Get Stuck?",
+  "title": "How Does a Giant Tunnel Machine Push Itself Forward?",
   "category": "construction",
-  "episode": null,
+  "episode": "ep009-tunnel-machine",
   "base": 8.9,
-  "status": "idea",
+  "status": "ready",
   "score": 8.9
  },
  {
@@ -152,6 +152,14 @@
   "score": 8.5
  },
  {
+  "title": "How Does an Excavator Get Its Huge Strength From Oil?",
+  "category": "construction",
+  "episode": null,
+  "base": 8.5,
+  "status": "idea",
+  "score": 8.5
+ },
+ {
   "title": "How Does a Vending Machine Tell Fake Coins?",
   "category": "everyday machines",
   "episode": null,
@@ -170,6 +178,14 @@
  {
   "title": "How Does a Pop-Up Toaster Know When to Pop?",
   "category": "home",
+  "episode": null,
+  "base": 8.4,
+  "status": "idea",
+  "score": 8.4
+ },
+ {
+  "title": "How Does a Train Tunnel Under a River Stay Dry?",
+  "category": "construction",
   "episode": null,
   "base": 8.4,
   "status": "idea",
