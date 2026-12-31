@@ -1,13 +1,5 @@
 [
  {
-  "title": "How Does a Giant Tunnel Machine Push Itself Forward?",
-  "category": "construction",
-  "episode": "ep009-tunnel-machine",
-  "base": 8.9,
-  "status": "ready",
-  "score": 8.9
- },
- {
   "title": "How Do Skyscrapers Survive Earthquakes?",
   "category": "construction",
   "episode": null,
@@ -326,6 +318,14 @@
   "base": 9.0,
   "status": "done",
   "score": 9.0
+ },
+ {
+  "title": "How Does a Giant Tunnel Machine Push Itself Forward?",
+  "category": "construction",
+  "episode": "ep009-tunnel-machine",
+  "base": 8.9,
+  "status": "done",
+  "score": 8.9
  },
  {
   "title": "How Does a Key Know Which Lock It Fits?",
