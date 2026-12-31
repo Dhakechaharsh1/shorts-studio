@@ -1,5 +1,5 @@
 # What the numbers say
-_2026-12-30 - 7 videos measured_
+_2026-12-31 - 8 videos measured_
 
 Not enough views yet. Topic order is the director's own ranking.
 
