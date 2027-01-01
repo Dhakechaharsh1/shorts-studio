@@ -8,14 +8,6 @@
   "score": 8.9
  },
  {
-  "title": "How Does a Submarine Sink on Purpose?",
-  "category": "ships",
-  "episode": "ep010-submarine",
-  "base": 8.8,
-  "status": "ready",
-  "score": 8.8
- },
- {
   "title": "How Do Train Tracks Switch Without Derailing the Train?",
   "category": "trains",
   "episode": null,
@@ -120,6 +112,14 @@
   "score": 8.6
  },
  {
+  "title": "How Does a Floating Dock Lift a Whole Ship Out of the Sea?",
+  "category": "ships",
+  "episode": null,
+  "base": 8.6,
+  "status": "idea",
+  "score": 8.6
+ },
+ {
   "title": "How Does an Ejection Seat Clear the Tail?",
   "category": "aircraft",
   "episode": null,
@@ -178,6 +178,14 @@
  {
   "title": "How Does a Train Tunnel Under a River Stay Dry?",
   "category": "construction",
+  "episode": null,
+  "base": 8.4,
+  "status": "idea",
+  "score": 8.4
+ },
+ {
+  "title": "How Does a Life Vest Inflate the Second You Hit the Water?",
+  "category": "ships",
   "episode": null,
   "base": 8.4,
   "status": "idea",
@@ -328,27 +336,19 @@
   "score": 8.9
  },
  {
+  "title": "How Does a Submarine Sink on Purpose?",
+  "category": "ships",
+  "episode": "ep010-submarine",
+  "base": 8.8,
+  "status": "done",
+  "score": 8.8
+ },
+ {
   "title": "How Does a Key Know Which Lock It Fits?",
   "category": "everyday machines",
   "episode": "ep008-door-key",
   "base": 8.8,
   "status": "done",
   "score": 8.8
- },
- {
-  "title": "How Does a Life Vest Inflate the Second You Hit the Water?",
-  "category": "ships",
-  "episode": null,
-  "base": 8.4,
-  "status": "idea",
-  "score": 8.4
- },
- {
-  "title": "How Does a Floating Dock Lift a Whole Ship Out of the Sea?",
-  "category": "ships",
-  "episode": null,
-  "base": 8.6,
-  "status": "idea",
-  "score": 8.6
  }
 ]
