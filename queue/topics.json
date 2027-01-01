@@ -10,9 +10,9 @@
  {
   "title": "How Does a Submarine Sink on Purpose?",
   "category": "ships",
-  "episode": null,
+  "episode": "ep010-submarine",
   "base": 8.8,
-  "status": "idea",
+  "status": "ready",
   "score": 8.8
  },
  {
@@ -334,5 +334,21 @@
   "base": 8.8,
   "status": "done",
   "score": 8.8
+ },
+ {
+  "title": "How Does a Life Vest Inflate the Second You Hit the Water?",
+  "category": "ships",
+  "episode": null,
+  "base": 8.4,
+  "status": "idea",
+  "score": 8.4
+ },
+ {
+  "title": "How Does a Floating Dock Lift a Whole Ship Out of the Sea?",
+  "category": "ships",
+  "episode": null,
+  "base": 8.6,
+  "status": "idea",
+  "score": 8.6
  }
 ]

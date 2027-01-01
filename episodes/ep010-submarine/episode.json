@@ -1,0 +1,35 @@
+{
+  "id": "ep010-submarine", "status": "ready",
+  "title": "How Does a Submarine Sink on Purpose?",
+  "category": "ships",
+  "voice": "af_heart", "speed": 1.04, "gap": 0.2,
+  "lines": [
+    {"shot": "hook",    "text": "This submarine has giant holes in its belly."},
+    {"shot": "open",    "text": "They're open to the sea. So why isn't it sinking?"},
+    {"shot": "hulls",   "text": "Inside, there are two hulls, one within the other."},
+    {"shot": "crew",    "text": "The crew lives in the inner one, nice and dry."},
+    {"shot": "tanks",   "text": "Around them are big, empty tanks, with the holes at the bottom."},
+    {"shot": "glass",   "text": "Push a glass upside down into water, and the air stays trapped."},
+    {"shot": "trapped", "text": "Same thing here. Trapped air keeps the sea out, and the submarine up."},
+    {"shot": "valve",   "text": "To sink, the crew opens these orange valves on top."},
+    {"shot": "vent",    "text": "Air blasts out, and the sea rushes in through the holes."},
+    {"shot": "heavy",   "text": "Now it's carrying tons of water, so down it goes."},
+    {"shot": "hover",   "text": "Smaller tanks fine-tune the weight, until it just hangs there."},
+    {"shot": "stuck",   "text": "But now it's full of water. How does it get back up?"},
+    {"shot": "clever",  "text": "Here's the clever part. It packed its own air, squeezed into steel bottles."},
+    {"shot": "shut",    "text": "Shut the valves, and let that air loose."},
+    {"shot": "blow",    "text": "It pushes the water back out through the same holes."},
+    {"shot": "rise",    "text": "And the submarine pops up to the surface."},
+    {"shot": "outro",   "text": "Those holes aren't a mistake. They're how it dives. That's why"}
+  ],
+  "emphasis": ["holes", "open", "sinking", "two", "inner", "dry", "empty", "bottom", "trapped", "air", "orange", "blasts", "rushes", "tons", "down", "hangs", "full", "up", "clever", "squeezed", "bottles", "Shut", "loose", "out", "pops", "mistake", "dives"],
+  "description": "A submarine has big holes in the bottom of its hull, and they are open to the sea. Trapped air keeps the water out, until the crew opens a few valves on top. Here is how a submarine sinks on purpose, hangs still underwater, and comes back up.",
+  "tags": ["how it works", "submarine", "how submarines work", "ballast tank", "how submarines dive", "buoyancy", "ships", "engineering", "3d animation", "cutaway", "shorts"],
+  "sources": [
+    {"title": "Vent (submarine) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vent_(submarine)"},
+    {"title": "How Submarines Work (HowStuffWorks)", "url": "https://science.howstuffworks.com/transport/engines-equipment/submarine1.htm"},
+    {"title": "Diving a submarine (J.T. McDaniel)", "url": "https://jtmcdaniel.com/diving.html"},
+    {"title": "Kingston valve (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kingston_valve"}
+  ],
+  "facts": ["the bottom of the ballast tank is open to the sea, so as soon as the air is released water floods in (McDaniel; Wikipedia: flood ports)", "most of the time the tanks are kept full of air, which makes the submarine light, and as long as they stay full of air it floats (McDaniel)", "vents are valves at the top of the ballast tanks; opening them lets air escape and water enter through the flood ports, and the escaping air makes the spray seen when a submarine dives (Wikipedia)", "smaller trim tanks balance air and water until the submarine's density matches the sea around it, neutral buoyancy (HowStuffWorks)", "compressed air is carried on board in air flasks (HowStuffWorks)", "to surface, the main vents are closed and high-pressure air is blown into the tanks, forcing the water out through the flood ports (Wikipedia)", "the submarine shown is a double-hull type: a light outer hull around a strong inner one, with the ballast tanks between"]
+}
