@@ -1,0 +1,36 @@
+{
+  "id": "ep011-skyscraper", "status": "ready",
+  "title": "How Do Skyscrapers Survive Earthquakes?",
+  "category": "construction",
+  "voice": "af_heart", "speed": 1.04, "gap": 0.2,
+  "lines": [
+    {"shot": "hook",    "text": "This skyscraper is bending in an earthquake."},
+    {"shot": "stiff",   "text": "Good. A tower that can't bend can break."},
+    {"shot": "bones",   "text": "So its steel bones are built to sway, like a tree."},
+    {"shot": "rhythm",  "text": "But every tower has its own rhythm."},
+    {"shot": "swing",   "text": "Push a swing in rhythm, and it goes higher and higher."},
+    {"shot": "grow",    "text": "If the ground shakes in that rhythm, every sway gets bigger."},
+    {"shot": "reveal",  "text": "So near the top, some towers hide a giant steel ball."},
+    {"shot": "cars",    "text": "It can weigh as much as two hundred cars,"},
+    {"shot": "cables",  "text": "and hangs from thick steel cables."},
+    {"shot": "late",    "text": "When the tower swings right, the heavy ball lags behind,"},
+    {"shot": "tug",     "text": "so it keeps tugging the tower back the other way."},
+    {"shot": "clever",  "text": "Here's the clever part. The cables are just the right length, so the ball keeps the tower's own rhythm."},
+    {"shot": "pump",    "text": "Each swing pumps these giant shock absorbers."},
+    {"shot": "oil",     "text": "They squeeze oil through tiny holes, and turn the shaking into heat."},
+    {"shot": "calm",    "text": "So every sway gets smaller, until the tower calms down."},
+    {"shot": "six",     "text": "One Tokyo skyscraper hung six giant weights on its roof, to cut swaying by up to sixty percent."},
+    {"shot": "outro",   "text": "So a strong tower doesn't stand still. It moves. And right now,"}
+  ],
+  "emphasis": ["bending", "earthquake", "break", "bones", "sway", "tree", "rhythm", "higher", "bigger", "giant", "ball", "two", "hundred", "cables", "right", "behind", "tugging", "clever", "length", "shock", "absorbers", "oil", "holes", "heat", "smaller", "calms", "six", "sixty", "moves"],
+  "description": "A skyscraper in an earthquake is meant to bend. The danger is when every sway gets bigger than the last. Some towers hide a giant hanging weight near the top that swings late on purpose and calms the whole building down. Here is how it works, cut open.",
+  "tags": ["how it works", "skyscraper", "earthquake engineering", "tuned mass damper", "how skyscrapers survive earthquakes", "earthquake proof building", "pendulum", "construction", "engineering", "3d animation", "cutaway", "shorts"],
+  "sources": [
+    {"title": "Japanese companies to fit quake-damping pendulums to skyscraper (Phys.org)", "url": "https://phys.org/news/2013-08-japanese-companies-quake-damping-pendulums.html"},
+    {"title": "300-ton pendulums that reduce swaying in skyscrapers (Equipment World)", "url": "https://www.equipmentworld.com/equipment/article/14952370/japanese-companies-develop-300-ton-pendulums-that-reduce-swaying-in-skyscrapers-during-earthquakes"},
+    {"title": "Fluid viscous dampers and tuned mass dampers (STRUCTURE magazine)", "url": "https://www.structuremag.org/wp-content/uploads/2016/06/C-StrucPerformance-Eder-July161.pdf"},
+    {"title": "Tuned Mass Dampers in Skyscrapers (Practical Engineering)", "url": "https://practical.engineering/blog/2016/2/14/tuned-mass-dampers-in-skyscrapers"},
+    {"title": "Why earthquake-resilient structures flex (The Manila Times)", "url": "https://test.manilatimes.net/2026/06/13/business/science-technology/why-earthquake-resilient-structures-flex/2364475"}
+  ],
+  "facts": ["a completely rigid structure has little ability to absorb the forces of shaking; structural steel can bend, stretch and absorb energy while staying intact, so frames are permitted to sway (Manila Times)", "a skyscraper has a natural frequency like a guitar string, and a strong earthquake can excite it (Practical Engineering)", "a pendulum's rhythm depends on its length, so it can be matched to the building (Practical Engineering)", "a mass damper is usually a steel mass of several hundred to one thousand tons hung on cables, moving out of phase with the building (STRUCTURE magazine)", "the 300 ton pendulums made for Tokyo weigh about as much as 200 cars of 1.5 tons each, so 'can weigh as much as two hundred cars' is on the low side", "fluid viscous dampers force oil through small openings and turn movement into heat (STRUCTURE magazine)", "six 300 ton pendulums on the roof of a 55 storey Tokyo skyscraper, expected to cut swaying by as much as 60 percent (Phys.org, Equipment World)", "the sway is drawn much bigger and faster than in real life so it can be seen"]
+}
