@@ -108,5 +108,16 @@
   "youtube_category_id": "28",
   "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep010-submarine/ep010-submarine.mp4",
   "made_at": "2027-01-01T02:14:02+00:00"
+ },
+ {
+  "id": "ep011-skyscraper",
+  "buffer_post_id": null,
+  "live_at": null,
+  "title": "How Do Skyscrapers Survive Earthquakes?",
+  "category": "construction",
+  "text": "A skyscraper in an earthquake is meant to bend. The danger is when every sway gets bigger than the last. Some towers hide a giant hanging weight near the top that swings late on purpose and calms the whole building down. Here is how it works, cut open.\n\nSources: Japanese companies to fit quake-damping pendulums to skyscraper (Phys.org); 300-ton pendulums that reduce swaying in skyscrapers (Equipment World); Fluid viscous dampers and tuned mass dampers (STRUCTURE magazine); Tuned Mass Dampers in Skyscrapers (Practical Engineering); Why earthquake-resilient structures flex (The Manila Times)\n\n3D animation made with code. Narration is a synthetic voice.\n\n#howitworks #engineering #shorts",
+  "youtube_category_id": "28",
+  "url": "https://github.com/Dhakechaharsh1/shorts-studio/releases/download/ep011-skyscraper/ep011-skyscraper.mp4",
+  "made_at": "2027-01-02T02:20:17+00:00"
  }
 ]
