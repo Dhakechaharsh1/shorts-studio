@@ -3,13 +3,69 @@
   "title": "How Do Train Tracks Switch Without Derailing the Train?",
   "category": "trains",
   "episode": null,
-  "base": 8.8,
+  "base": 9.2,
   "status": "idea",
-  "score": 8.8
+  "score": 9.2
  },
  {
-  "title": "How Does a Traffic Light Know You're Waiting?",
+  "title": "What Happens Inside a Concrete Truck If It Stops Spinning?",
+  "category": "construction",
+  "episode": null,
+  "base": 9.1,
+  "status": "idea",
+  "score": 9.1
+ },
+ {
+  "title": "How Does a Drawbridge Lift a Whole Road?",
   "category": "city",
+  "episode": null,
+  "base": 9.1,
+  "status": "idea",
+  "score": 9.1
+ },
+ {
+  "title": "How Does an Oil Rig Float Without Drifting Away?",
+  "category": "ships",
+  "episode": null,
+  "base": 8.9,
+  "status": "idea",
+  "score": 8.9
+ },
+ {
+  "title": "How Does an Airbag Fill Before You Blink?",
+  "category": "cars",
+  "episode": null,
+  "base": 8.9,
+  "status": "idea",
+  "score": 8.9
+ },
+ {
+  "title": "How Does a Roller Coaster Stop Without Brake Pads?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 8.9,
+  "status": "idea",
+  "score": 8.9
+ },
+ {
+  "title": "How Does a Dam Stop Itself From Overflowing?",
+  "category": "construction",
+  "episode": null,
+  "base": 8.9,
+  "status": "idea",
+  "score": 8.9
+ },
+ {
+  "title": "How Does an Ejection Seat Clear the Tail?",
+  "category": "aircraft",
+  "episode": null,
+  "base": 8.9,
+  "status": "idea",
+  "score": 8.9
+ },
+ {
+  "title": "How Does a Floating Dock Lift a Whole Ship Out of the Sea?",
+  "category": "ships",
   "episode": null,
   "base": 8.8,
   "status": "idea",
@@ -18,38 +74,6 @@
  {
   "title": "How Does an Escalator Hide Its Steps?",
   "category": "everyday machines",
-  "episode": null,
-  "base": 8.7,
-  "status": "idea",
-  "score": 8.7
- },
- {
-  "title": "What Happens Inside a Concrete Truck If It Stops Spinning?",
-  "category": "construction",
-  "episode": null,
-  "base": 8.7,
-  "status": "idea",
-  "score": 8.7
- },
- {
-  "title": "How Does an Oil Rig Float Without Drifting Away?",
-  "category": "ships",
-  "episode": null,
-  "base": 8.7,
-  "status": "idea",
-  "score": 8.7
- },
- {
-  "title": "How Does a Drawbridge Lift a Whole Road?",
-  "category": "city",
-  "episode": null,
-  "base": 8.7,
-  "status": "idea",
-  "score": 8.7
- },
- {
-  "title": "How Does an Airbag Fill Before You Blink?",
-  "category": "cars",
   "episode": null,
   "base": 8.7,
   "status": "idea",
@@ -72,22 +96,6 @@
   "score": 8.6
  },
  {
-  "title": "How Does a Roller Coaster Stop Without Brake Pads?",
-  "category": "everyday machines",
-  "episode": null,
-  "base": 8.6,
-  "status": "idea",
-  "score": 8.6
- },
- {
-  "title": "How Does a Dam Stop Itself From Overflowing?",
-  "category": "construction",
-  "episode": null,
-  "base": 8.6,
-  "status": "idea",
-  "score": 8.6
- },
- {
   "title": "How Does a Ship Lay a Cable Across the Whole Ocean?",
   "category": "ships",
   "episode": null,
@@ -102,22 +110,6 @@
   "base": 8.6,
   "status": "idea",
   "score": 8.6
- },
- {
-  "title": "How Does a Floating Dock Lift a Whole Ship Out of the Sea?",
-  "category": "ships",
-  "episode": null,
-  "base": 8.6,
-  "status": "idea",
-  "score": 8.6
- },
- {
-  "title": "How Does an Ejection Seat Clear the Tail?",
-  "category": "aircraft",
-  "episode": null,
-  "base": 8.5,
-  "status": "idea",
-  "score": 8.5
  },
  {
   "title": "How Does Water Reach the 50th Floor?",
@@ -152,24 +144,8 @@
   "score": 8.5
  },
  {
-  "title": "How Does a Vending Machine Tell Fake Coins?",
-  "category": "everyday machines",
-  "episode": null,
-  "base": 8.4,
-  "status": "idea",
-  "score": 8.4
- },
- {
   "title": "How Does a Car Wash Know Where Your Car Is?",
   "category": "cars",
-  "episode": null,
-  "base": 8.4,
-  "status": "idea",
-  "score": 8.4
- },
- {
-  "title": "How Does a Pop-Up Toaster Know When to Pop?",
-  "category": "home",
   "episode": null,
   "base": 8.4,
   "status": "idea",
@@ -208,14 +184,6 @@
   "score": 8.3
  },
  {
-  "title": "How Does a Smoke Detector Smell Fire?",
-  "category": "home",
-  "episode": null,
-  "base": 8.3,
-  "status": "idea",
-  "score": 8.3
- },
- {
   "title": "Why Do Airplane Wheels Smoke When They Land?",
   "category": "aircraft",
   "episode": null,
@@ -224,12 +192,12 @@
   "score": 8.2
  },
  {
-  "title": "How Does a Metronome Keep Perfect Time?",
-  "category": "everyday machines",
+  "title": "How Does a Traffic Light Know You're Waiting?",
+  "category": "city",
   "episode": null,
-  "base": 8.2,
+  "base": 8.0,
   "status": "idea",
-  "score": 8.2
+  "score": 8.0
  },
  {
   "title": "How Does a Rock Climber's Rope Catch Itself?",
@@ -240,6 +208,22 @@
   "score": 8.0
  },
  {
+  "title": "How Does a Vending Machine Tell Fake Coins?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 7.9,
+  "status": "idea",
+  "score": 7.9
+ },
+ {
+  "title": "How Does a Pop-Up Toaster Know When to Pop?",
+  "category": "home",
+  "episode": null,
+  "base": 7.9,
+  "status": "idea",
+  "score": 7.9
+ },
+ {
   "title": "How Does a Zipper Actually Hold?",
   "category": "everyday machines",
   "episode": null,
@@ -248,12 +232,12 @@
   "score": 7.9
  },
  {
-  "title": "How Does a Microwave Lock Keep the Waves In?",
+  "title": "How Does a Smoke Detector Smell Fire?",
   "category": "home",
   "episode": null,
-  "base": 7.9,
+  "base": 7.8,
   "status": "idea",
-  "score": 7.9
+  "score": 7.8
  },
  {
   "title": "How Does a Ballpoint Pen Not Leak?",
@@ -262,6 +246,22 @@
   "base": 7.8,
   "status": "idea",
   "score": 7.8
+ },
+ {
+  "title": "How Does a Metronome Keep Perfect Time?",
+  "category": "everyday machines",
+  "episode": null,
+  "base": 7.6,
+  "status": "idea",
+  "score": 7.6
+ },
+ {
+  "title": "How Does a Microwave Lock Keep the Waves In?",
+  "category": "home",
+  "episode": null,
+  "base": 7.4,
+  "status": "idea",
+  "score": 7.4
  },
  {
   "title": "Why Doesn't a Parking Brake Fail on a Hill?",

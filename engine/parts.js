@@ -56,6 +56,9 @@ export function person({shirt='#e5484d',pants='#2f3f66',skin='#f1b48a',hair='#3a
     mouth.visible=fear>.25;mouth.scale.set(1,.35+fear*.95,.35);smile.visible=!mouth.visible;brows.forEach((b,i)=>{const s=i?1:-1;b.position.y=.222+fear*.022;b.rotation.z=Math.PI/2-s*fear*.38});eyes.forEach(([e])=>e.scale.set(1+fear*.22,1+fear*.3,.5))};
   g.userData.pose({});return g}
 
+// our builder: the same person in every episode, so people recognise the channel
+export const host=(o={})=>person({shirt:'#2f74c8',helmet:'#ffd23d',shoes:'#ffd23d',pants:'#3a3f47',skin:'#8d5a3b',hair:'#1d1512',...o});
+
 // room furniture picked by seed, for cutaway buildings
 export function furnish(seed,w,h){const r=rng(seed),g=new THREE.Group(),pal=['#2a9d8f','#e76f51','#457b9d','#e9c46a','#8d6cab'],c=()=>pal[r()*pal.length|0],wood=mat('wood','#b07a4a'),k=r()*4|0;
   if(k===0){const m=mat('plaster',c());g.add(box(1.5,.38,.7,m,0,.27,0,.08),box(1.5,.5,.18,m,0,.62,-.28,.08),box(.18,.55,.7,m,-.75,.38,0,.08),box(.18,.55,.7,m,.75,.38,0,.08))}
