@@ -1,13 +1,5 @@
 [
  {
-  "title": "How Do Skyscrapers Survive Earthquakes?",
-  "category": "construction",
-  "episode": "ep011-skyscraper",
-  "base": 8.9,
-  "status": "ready",
-  "score": 8.9
- },
- {
   "title": "How Do Train Tracks Switch Without Derailing the Train?",
   "category": "trains",
   "episode": null,
@@ -152,6 +144,14 @@
   "score": 8.5
  },
  {
+  "title": "Why Do Bridges Have Gaps in the Road?",
+  "category": "city",
+  "episode": null,
+  "base": 8.5,
+  "status": "idea",
+  "score": 8.5
+ },
+ {
   "title": "How Does a Vending Machine Tell Fake Coins?",
   "category": "everyday machines",
   "episode": null,
@@ -218,6 +218,14 @@
  {
   "title": "Why Do Airplane Wheels Smoke When They Land?",
   "category": "aircraft",
+  "episode": null,
+  "base": 8.2,
+  "status": "idea",
+  "score": 8.2
+ },
+ {
+  "title": "How Does a Metronome Keep Perfect Time?",
+  "category": "everyday machines",
   "episode": null,
   "base": 8.2,
   "status": "idea",
@@ -328,6 +336,14 @@
   "score": 9.0
  },
  {
+  "title": "How Do Skyscrapers Survive Earthquakes?",
+  "category": "construction",
+  "episode": "ep011-skyscraper",
+  "base": 8.9,
+  "status": "done",
+  "score": 8.9
+ },
+ {
   "title": "How Does a Giant Tunnel Machine Push Itself Forward?",
   "category": "construction",
   "episode": "ep009-tunnel-machine",
@@ -350,21 +366,5 @@
   "base": 8.8,
   "status": "done",
   "score": 8.8
- },
- {
-  "title": "How Does a Metronome Keep Perfect Time?",
-  "category": "everyday machines",
-  "episode": null,
-  "base": 8.2,
-  "status": "idea",
-  "score": 8.2
- },
- {
-  "title": "Why Do Bridges Have Gaps in the Road?",
-  "category": "city",
-  "episode": null,
-  "base": 8.5,
-  "status": "idea",
-  "score": 8.5
  }
 ]
